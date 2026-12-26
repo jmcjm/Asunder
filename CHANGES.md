@@ -28,7 +28,7 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 - **Snow and ice.** The mod's own snow pass places nothing in OTG 0.6. Biomes where 1.12 could show snow (116 of 428) have the line `Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)`, which lets Minecraft do it. `BiomeTemperature` between 0.15 and 0.47 is lowered a little (0.2 to 0.1675, for example), because Minecraft now counts the cold of height from Y 80 instead of 64 and more slowly. That keeps the snow line where 1.12 had it, Y 94 in this example. Grass and leaves that take their colour from the temperature have the colour of the original temperature written out (Highlands and the three Uplands biomes).
 
 ## Left out
-- 28 objects whose name another object already had. 1.12 loaded only the first one.
+- 29 objects whose name another object already had. 1.12 loaded only the first one it found, and that order depended on the file system. The port follows the order of Windows (NTFS). 20 of the 29 are identical to the object that stayed; the others are six hanging rocks, `volcano1`, `volcano2` and `PathCENTRE`.
 - Names of 13 objects the preset never had, and 10 broken lines in objects that 1.12 could not read.
 
 ## Known difference
