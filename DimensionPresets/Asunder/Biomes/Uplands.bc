@@ -35,7 +35,7 @@ BiomeWetness: 0.6
 SkyColor: 0x7BA5FF
 WaterColor: 0x3F76E4
 GrassColor: 0x42941C
-FoliageColor: 0xFFFFFF
+FoliageColor: 0x6CA460
 GrassColorModifier: None
 StrongholdsEnabled: false
 OceanMonumentsEnabled: false

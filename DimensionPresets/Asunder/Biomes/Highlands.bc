@@ -34,8 +34,8 @@ BiomeTemperature: 0.3175
 BiomeWetness: 0.5
 SkyColor: 0x7BA5FF
 WaterColor: 0x3F76E4
-GrassColor: 0xFFFFFF
-FoliageColor: 0xFFFFFF
+GrassColor: 0x8DB878
+FoliageColor: 0x71A556
 GrassColorModifier: None
 StrongholdsEnabled: false
 OceanMonumentsEnabled: false

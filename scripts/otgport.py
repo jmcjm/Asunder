@@ -462,7 +462,8 @@ class Preset:
         s = self.biomes[name][0]
         low = {k.lower(): v for k, v in s.items()}
         temp, wet = float(s['BiomeTemperature']), float(s['BiomeWetness'])
-        out = {'BiomeTemperature': fmt(round(snow_line_temperature(temp), 5)), 'BiomeWetness': fmt(wet)}
+        cold = snow_line_temperature(temp)
+        out = {'BiomeTemperature': fmt(round(cold, 5)), 'BiomeWetness': fmt(wet)}
         cols = {}
         for k in ('SkyColor', 'WaterColor', 'GrassColor', 'FoliageColor'):
             cols[k] = client112.color(s[k])
@@ -478,10 +479,11 @@ class Preset:
             wet2 = rain if rain > 0.0001 else 0.5
         else:
             wet2 = wet
-        if wet2 != wet:
+        if wet2 != wet or cold != temp:
             for k, m in (('GrassColor', 'grass'), ('FoliageColor', 'foliage')):
                 if cols[k] == client112.WHITE:
                     cols[k] = client112.colormap(m, temp, wet)
+        if wet2 != wet:
             out['BiomeWetness'] = fmt(round(wet2, 4))
             note('rain', f'{name}: BiomeWetness {fmt(wet)} -> {fmt(round(wet2, 4))}, the 1.12 client drew {drawn} there ({kind}: {tgt})')
         if kind in ('vanilla', 'otg') and tgt != name:
