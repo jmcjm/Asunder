@@ -64,7 +64,7 @@ CustomObject(plainsclutter1,plainsclutter2,plainsclutter3,plainsclutter4,plainsc
 CustomObject(ShrubOak14,ShrubOak15,ShrubOak16,ShrubOak17,ShrubOak18)
 CustomObject(ShrubBirch1,ShrubBirch3,ShrubBirch5,ShrubBirch7,ShrubBirch9,ShrubBirch11)
 CustomObject(PumpkinHead1,PumpkinHead2,PumpkinHead3)
-Plant(minecraft:carved_pumpkin[facing=south],7,20.0,12,250,minecraft:grass_block)
+Plant(minecraft:carved_pumpkin,7,20.0,12,250,minecraft:grass_block)
 Plant(minecraft:dandelion,40,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:farmland)
 Plant(minecraft:poppy,25,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:farmland)
 Plant(minecraft:dandelion,25,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:farmland)

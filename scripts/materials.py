@@ -31,16 +31,17 @@ for line in open(os.path.join(DATA, 'defaultmaterial.tsv')):
     n, i = line.split()
     DEFMAT[n.lower()] = int(i)
 
-# 1.12 getDefaultState() metadata where it is not 0, for blocks a bare name can point at.
-DEFAULT_META = {
-    50: 5, 75: 5, 76: 5,                      # torches: facing=up
-    23: 0, 158: 2,                            # dispenser forced to 0 by OTG; dropper facing=north
-    54: 2, 61: 2, 62: 2, 65: 2, 68: 2, 130: 2, 146: 2, 177: 2,   # chest, furnace, ladder, wall sign, ender chest, trapped chest, wall banner
-    120: 2, 131: 2, 144: 2, 127: 2, 26: 2,    # end portal frame, tripwire hook, skull, cocoa, bed
-    69: 4, 77: 4, 143: 4,                     # lever, buttons: facing=north
-    64: 3, 71: 3, 193: 3, 194: 3, 195: 3, 196: 3, 197: 3,       # doors: lower half facing=north
-    18: 8, 161: 8,                            # leaves: decayable, check_decay (same 26.4 state as 0)
-}
+# 1.12 getDefaultState() metadata of every block where it is not 0, from the 1.12.2 jar.
+DEFAULT_META = {i: meta for meta, ids in {
+    1: [90, 198, *range(219, 235)],           # portal, end rod, shulker boxes
+    2: [23, 26, 29, 33, 34, 36, 54, 61, 62, 65, 68, 86, 91, 93, 94, 107, 120, 127, 130, 131, 137, 144, 145, 146, 149, 150,
+        158, 177, 183, 184, 185, 186, 187, 210, 211, *range(235, 251)],      # blocks that face north
+    3: [53, 64, 67, 71, 108, 109, 114, 128, 134, 135, 136, 156, 163, 164, 180, 193, 194, 195, 196, 197, 203, 218],
+    4: [69, 77, 143, 202, 216],               # lever, buttons; purpur pillar and bone block lie along x
+    5: [50, 75, 76],                          # torches stand
+    8: [18, 161],                             # leaves: check_decay (same 26.4 state as 0)
+    14: [99, 100],                            # huge mushroom blocks: cap on every side
+}.items() for i in ids}
 # Stairs, dispenser and portal: OTG 1.12 parsed a bare name as data 0.
 FORCED_ZERO = {53, 67, 108, 109, 114, 128, 134, 135, 136, 156, 163, 164, 180, 203, 23, 90}
 

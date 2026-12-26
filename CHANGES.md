@@ -14,7 +14,7 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 - Caves, rivers, structures and bedrock stay off, as in the original.
 
 ## Blocks
-- All blocks were translated with Minecraft's own conversion tables, with the meaning they had in 1.12.
+- All blocks were translated with Minecraft's own conversion tables, with the meaning they had in 1.12. A name without a data value means the block's 1.12 default state: `PUMPKIN` faces north, `HUGE_MUSHROOM_1` has its cap on every side.
 - **`ReplacedBlocks`** is written out the way 1.12 applied it: the last entry for a block and height wins, and chains run to their end. Entries that swap a block for another colour or kind of itself (`STONE` to `STONE:5`) did nothing in 1.12 and are gone.
 - 1.12 replaced blocks after ores and plants were placed, OTG 0.6 while the islands are placed. Ores, plants and lakes therefore also accept the replaced block, and ores that were replaced themselves are split by height.
 - **Leaves** more than six blocks from a log in their object are persistent. In 1.12 they stayed, in 26.4.1 they would rot.

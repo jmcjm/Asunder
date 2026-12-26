@@ -66,7 +66,7 @@ UnderWaterOre(minecraft:gravel,4,1,68.992248,minecraft:dirt,minecraft:coarse_dir
 Tree(1,Taiga2,10,BigTree,1,Tree,9)
 Plant(Dandelion,4,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
 Plant(Tallgrass,10,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
-Plant(minecraft:carved_pumpkin[facing=south],1,3.0,12,250,minecraft:grass_block)
+Plant(minecraft:carved_pumpkin,1,3.0,12,250,minecraft:grass_block)
 Liquid(minecraft:water,85,100.0,32,224,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
 Liquid(minecraft:lava,85,100.0,32,224,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
 CustomObject(HangingRockMedium1,HangingRockMedium2,HangingRockMedium3,HangingRockMedium4,HangingRockMedium5,HangingRockMedium6,HangingRockSmall1,HangingRockSmall2,HangingRockSmall3,HangingRockSmall4,HangingRockSmall5,HangingRockSmall6)
