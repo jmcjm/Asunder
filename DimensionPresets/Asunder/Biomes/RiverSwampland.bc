@@ -32,8 +32,8 @@ IceBlock: minecraft:ice
 CooledLavaBlock: minecraft:lava
 BiomeTemperature: 0.8
 BiomeWetness: 0.9
-SkyColor: 0x78A7FF
-WaterColor: 0x37769B
+SkyColor: 0xFFFFFF
+WaterColor: 0x1E6F00
 GrassColor: 0x6A7039
 FoliageColor: 0x6A7039
 GrassColorModifier: Swamp

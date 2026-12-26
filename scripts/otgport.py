@@ -467,18 +467,11 @@ class Preset:
 
     def visuals(self, name):
         s = self.biomes[name][0]
-        low = {k.lower(): v for k, v in s.items()}
         temp, wet = float(s['BiomeTemperature']), float(s['BiomeWetness'])
         cold = snow_line_temperature(temp)
         out = {'BiomeTemperature': fmt(round(cold, 5)), 'BiomeWetness': fmt(wet)}
-        cols = {}
-        for k in ('SkyColor', 'WaterColor', 'GrassColor', 'FoliageColor'):
-            cols[k] = client112.color(s[k])
-        for k, m in (('GrassColor', 'grass'), ('FoliageColor', 'foliage')):
-            if low.get(k.lower() + 'ismultiplier', '').lower() == 'true' and cols[k] != client112.WHITE:
-                cols[k] = client112.multiplied(client112.colormap(m, temp, wet), cols[k])
-        kind, tgt, view = self.client.view(name)
-        cols.update({k: v for k, v in view.items() if isinstance(v, int)})
+        tgt, view = self.client.view(name)
+        cols = {k: view[k] for k in ('SkyColor', 'WaterColor', 'GrassColor', 'FoliageColor')}
         drawn, rain = self.client.precipitation(name)
         if drawn == 'none' and wet > 0.0001:
             wet2 = 0.0
@@ -492,12 +485,12 @@ class Preset:
                     cols[k] = client112.colormap(m, temp, wet)
         if wet2 != wet:
             out['BiomeWetness'] = fmt(round(wet2, 4))
-            note('rain', f'{name}: BiomeWetness {fmt(wet)} -> {fmt(round(wet2, 4))}, the 1.12 client drew {drawn} there ({kind}: {tgt})')
-        if kind in ('vanilla', 'otg') and tgt != name:
+            note('rain', f'{name}: BiomeWetness {fmt(wet)} -> {fmt(round(wet2, 4))}, the 1.12 client drew {drawn} there ({tgt})')
+        if tgt != name:
             note('colours', f'{name}: colours of {tgt}, the biome the 1.12 client saw')
         for k, v in cols.items():
             out[k] = '0x%06X' % v
-        out['GrassColorModifier'] = view.get('GrassColorModifier') or 'None'
+        out['GrassColorModifier'] = view['GrassColorModifier']
         return out
 
     def placed_as(self, name, world_key, key):

@@ -1,10 +1,10 @@
 """What the OTG 1.12 client drew for a biome's colours, written as 26.4 settings.
 
-In 1.12 a biome with ReplaceToBiomeName was saved under its target's id (ServerConfigProvider.findSavedBiomeId), so
-the client only ever saw the target: an OTG biome, followed through its own ReplaceToBiomeName, or a vanilla biome
-(a name with ':' or a default biome name, BiomeRegistryNames). Default biomes without a target replaced to
-themselves, i.e. to vanilla. Names are matched ignoring case. A vanilla biome showed its vanilla colours: the OTG
-colour listener skips the minecraft namespace.
+These presets were made with OTG of 2017 and early 2018 (up to v6, source dde990927). A biome with ReplaceToBiomeName was
+saved under the id of its target (ServerConfigProvider.indexSettings), so the client only ever saw the target. OTG
+registered its own biome under every id, the vanilla ones too, so a biome with a vanilla name was drawn with the
+colours, temperature and wetness of its own config (BiomeColorsListener). Only Hell, Sky and The Void stayed the biomes
+of the game. Since v7 (2019) a biome with a vanilla name is the biome of the game; that rule does not apply here.
 
 settings: {biome name: {lower-case key: value text}} of the 1.12 source.
 """
@@ -28,10 +28,9 @@ DEFAULTS = {r[0]: r[1] for r in _table('default-biomes-1.12.tsv')}     # case-se
 VANILLA = {r[1]: (float(r[2]), float(r[3]), int(r[4], 16) if r[4] else WHITE, 'norain' not in r[5], 'snow' in r[5])
            for r in _table('vanilla-biomes-1.12.2.tsv')}
 COLORMAPS = {}
-SWAMP = {'minecraft:swampland', 'minecraft:mutated_swampland'}
-ROOFED = {'minecraft:roofed_forest', 'minecraft:mutated_roofed_forest'}
-MESA = {'minecraft:mesa', 'minecraft:mesa_rock', 'minecraft:mesa_clear_rock', 'minecraft:mutated_mesa',
-        'minecraft:mutated_mesa_rock', 'minecraft:mutated_mesa_clear_rock'}
+# OTG gave these two names the swamp colours of the game, whatever the config says.
+SWAMP = {'Swampland', 'Swampland M'}
+GAME_BIOMES = {'Hell', 'Sky', 'The Void'}
 # 1.12 multiplied the blue water texture by WaterColor; 26.4 tints a grey texture with an absolute colour and draws
 # 0xFFFFFF as 0x3F76E4. So a 1.12 multiplier M becomes 0x3F76E4 scaled per channel by M.
 WATER_DEFAULT = 0x3F76E4
@@ -105,91 +104,52 @@ def otg_temperature(s):
 class Client112:
     def __init__(self, settings):
         self.settings = settings
-        self.by_lower = {n.lower(): n for n in settings}
 
     def target(self, name):
-        """('self', name) | ('otg', biome) | ('vanilla', registry name) | ('missing', text): what the client saw."""
-        s = self.settings[name]
-        rt = (s.get('replacetobiomename') or '').strip()
+        """The biome the chunk carried. OTG read no ReplaceToBiomeName for a vanilla name (BiomeConfig)."""
+        rt = '' if name in DEFAULTS else (self.settings[name].get('replacetobiomename') or '').strip()
         if not rt:
-            return ('vanilla', DEFAULTS[name]) if name in DEFAULTS else ('self', name)
-        seen = 0
-        while True:
-            rt = DEFAULTS.get(rt, rt)
-            if ':' in rt:
-                return ('vanilla', rt)
-            nxt = self.by_lower.get(rt.lower())
-            if nxt is None:
-                return ('missing', rt)
-            nrt = (self.settings[nxt].get('replacetobiomename') or '').strip()
-            if not nrt:
-                return ('vanilla', DEFAULTS[nxt]) if nxt in DEFAULTS else ('otg', nxt)
-            rt = nrt
-            seen += 1
-            if seen > 100:
-                return ('missing', rt)
+            return name
+        if rt not in self.settings or self.target(rt) != rt:
+            raise ValueError(f'{name}: OTG 1.12 rejects ReplaceToBiomeName "{rt}"')
+        return rt
 
     def view(self, name):
-        """{26.4 key: value} for the colours the 1.12 client drew, where the target is not the biome itself.
-        Colours are ints, None drops the key, GrassColorModifier is a name. Own temperature decides a white entry:
-        26.4 draws the colormap at the biome's own temperature and wetness."""
-        kind, tgt = self.target(name)
-        own = self.settings[name]
-        if kind == 'self':
-            return kind, tgt, ({'WaterColor': water264(color(own['watercolor']))} if 'watercolor' in own else {})
-        if kind == 'missing':
-            return kind, tgt, {}
-        own_t = f32(float(own.get('biometemperature', '0.5')))
-        own_w = f32(float(own.get('biomewetness', '0.5')))
-        out = {}
-        if kind == 'vanilla':
-            temp, rain, wmul = VANILLA[tgt][:3]
-            out['SkyColor'] = vanilla_sky(temp)
-            out['WaterColor'] = water264(wmul)
-            if tgt in SWAMP:
-                out['GrassColor'], out['FoliageColor'] = SWAMP_GRASS_FOLIAGE, SWAMP_GRASS_FOLIAGE
-                out['GrassColorModifier'] = 'Swamp'
-            elif tgt in MESA:
-                out['GrassColor'], out['FoliageColor'] = 0x90814D, 0x9E814D
-            else:
-                out['GrassColor'] = colormap('grass', temp, rain)
-                out['FoliageColor'] = colormap('foliage', temp, rain)
-                if tgt in ROOFED:
-                    out['GrassColorModifier'] = 'DarkForest'
-            out['GrassColor2'] = out['FoliageColor2'] = None
+        """(biome the client saw, {26.4 key: value}). Colours are ints, GrassColorModifier is a name. A colour is white
+        where 26.4 draws the same one from the colormap at the biome's own temperature and wetness."""
+        tgt = self.target(name)
+        s, own = self.settings[tgt], self.settings[name]
+        if tgt in GAME_BIOMES:
+            temp, rain = VANILLA[DEFAULTS[tgt]][:2]
+            sky = vanilla_sky(temp)
         else:
-            ts = self.settings[tgt]
-            temp, rain = otg_temperature(ts), f32(float(ts.get('biomewetness', '0.5')))
-            if 'skycolor' in ts:
-                out['SkyColor'] = color(ts['skycolor'])
-            out['WaterColor'] = water264(color(ts.get('watercolor', '#FFFFFF')))
-            for key, cmap in (('GrassColor', 'grass'), ('FoliageColor', 'foliage')):
-                c = color(ts.get(key.lower(), '#FFFFFF'))
-                mult = (ts.get(key.lower() + 'ismultiplier') or '').strip().lower() == 'true'
-                c2 = ts.get(key.lower() + '2')
-                if c == WHITE and (c2 is None or color(c2) == WHITE):
-                    drawn = colormap(cmap, temp, rain)
-                    out[key] = WHITE if drawn == colormap(cmap, own_t, own_w) else drawn
-                    out[key + '2'] = None
-                elif mult and c != WHITE:
-                    out[key] = multiplied(colormap(cmap, temp, rain), c)
-                    out[key + '2'] = None
-                else:
-                    out[key] = c
-                    out[key + '2'] = None if c2 is None or color(c2) == WHITE else c2.strip()
-        if 'GrassColorModifier' not in out and 'grasscolormodifier' in own:
-            out['GrassColorModifier'] = 'None'
-        return kind, tgt, out
+            temp, rain = otg_temperature(s), f32(float(s.get('biomewetness', '0.5')))
+            sky = color(s.get('skycolor', '#7BA5FF'))
+        out = {'SkyColor': sky, 'WaterColor': water264(color(s.get('watercolor', '#FFFFFF'))), 'GrassColorModifier': 'None'}
+        if tgt in SWAMP:
+            out['GrassColor'] = out['FoliageColor'] = SWAMP_GRASS_FOLIAGE
+            out['GrassColorModifier'] = 'Swamp'
+            return tgt, out
+        own_t, own_w = f32(float(own.get('biometemperature', '0.5'))), f32(float(own.get('biomewetness', '0.5')))
+        for key, cmap in (('GrassColor', 'grass'), ('FoliageColor', 'foliage')):
+            c = color(s.get(key.lower(), '#FFFFFF'))
+            mult = s.get(key.lower() + 'ismultiplier', 'true').strip().lower() == 'true'
+            if c == WHITE and (mult or key == 'FoliageColor'):
+                drawn = colormap(cmap, temp, rain)
+                out[key] = WHITE if drawn == colormap(cmap, own_t, own_w) else drawn
+            else:
+                out[key] = multiplied(colormap(cmap, temp, rain), c) if mult else c
+        return tgt, out
 
     def precipitation(self, name):
         """(drawn, rainfall): what the 1.12 client drew at sea level for the biome the chunk carried ('none', 'rain'
-        or 'snow'), and that biome's rainfall. Vanilla: the jar's rain/snow flags. OTG: rain enabled by wetness above
-        0.0001, snow enabled by a raw temperature up to 0.15 (BiomePropertiesCustom), the kind by the snapped one."""
-        kind, tgt = self.target(name)
-        if kind == 'vanilla':
-            temp, rain, _, rain_on, snow_on = VANILLA[tgt]
+        or 'snow'), and that biome's rainfall. OTG: rain enabled by wetness above 0.0001, snow enabled by a raw
+        temperature up to 0.15 (BiomePropertiesCustom), the kind by the snapped one."""
+        tgt = self.target(name)
+        if tgt in GAME_BIOMES:
+            temp, rain, _, rain_on, snow_on = VANILLA[DEFAULTS[tgt]]
             return precip(temp, rain_on, snow_on), rain
-        ts = self.settings[tgt if kind == 'otg' else name]
+        ts = self.settings[tgt]
         raw_t = f32(float(ts.get('biometemperature', '0.5')))
         wet = f32(float(ts.get('biomewetness', '0.5')))
         return precip(otg_temperature(ts), wet > 0.0001, raw_t <= f32(0.15)), wet

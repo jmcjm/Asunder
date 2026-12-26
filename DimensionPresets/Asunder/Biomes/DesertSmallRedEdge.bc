@@ -32,7 +32,7 @@ IceBlock: minecraft:ice
 CooledLavaBlock: minecraft:lava
 BiomeTemperature: 0.6
 BiomeWetness: 0.0
-SkyColor: 0x6EB1FF
+SkyColor: 0x7BA5FF
 WaterColor: 0x3F76E4
 GrassColor: 0xBFB755
 FoliageColor: 0xAEA42A

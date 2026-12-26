@@ -31,11 +31,11 @@ WaterBlock: minecraft:water
 IceBlock: minecraft:ice
 CooledLavaBlock: minecraft:lava
 BiomeTemperature: 1.5
-BiomeWetness: 0.0
-SkyColor: 0x6EB1FF
+BiomeWetness: 0.5
+SkyColor: 0x7BA5FF
 WaterColor: 0x3F76E4
-GrassColor: 0x90814D
-FoliageColor: 0x9E814D
+GrassColor: 0xFFFFFF
+FoliageColor: 0xFFFFFF
 GrassColorModifier: None
 StrongholdsEnabled: false
 OceanMonumentsEnabled: false
