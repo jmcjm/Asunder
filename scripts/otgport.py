@@ -120,9 +120,9 @@ _SNOW = [x for x in _MON if x['mob'] != 'minecraft:skeleton'] + [e('skeleton', 2
 _WOLF, _RABBIT = e('wolf', 5, 4, 4), e('rabbit', 4, 2, 3)
 
 
-def _v(creatures, monsters=_MON):
+def _v(creatures, monsters=_MON, water=(e('squid', 10, 4, 4),)):
     return {'SpawnMonsters': monsters, 'SpawnCreatures': creatures,
-            'SpawnWaterCreatures': [e('squid', 10, 4, 4)], 'SpawnAmbientCreatures': [e('bat', 10, 8, 8)]}
+            'SpawnWaterCreatures': water, 'SpawnAmbientCreatures': [e('bat', 10, 8, 8)]}
 
 
 _KINDS = {
@@ -131,14 +131,15 @@ _KINDS = {
     'hills': _v(_FARM + [e('llama', 5, 4, 6)]),
     'forest': _v(_FARM + [_WOLF]),
     'flower': _v(_FARM + [_RABBIT]),
-    'roofed': _v(_FARM),
+    'woods': _v(_FARM),
     'taiga': _v(_FARM + [e('wolf', 8, 4, 4), _RABBIT]),
     'savanna': _v(_FARM + [e('horse', 1, 2, 6), e('donkey', 1, 1, 1)]),
     'savanna_plateau': _v(_FARM + [e('horse', 1, 2, 6), e('donkey', 1, 1, 1), e('llama', 8, 4, 4)]),
     'swamp': _v(_FARM, _MON + [e('slime', 1, 1, 1)]),
     'jungle': _v(_FARM + [e('parrot', 40, 1, 2), e('chicken', 10, 4, 4)], _MON + [e('ocelot', 2, 1, 1)]),
+    'jungle_edge': _v(_FARM + [e('parrot', 40, 1, 2), e('chicken', 10, 4, 4)]),
     'snow': _v([e('rabbit', 10, 2, 3), e('polar_bear', 1, 1, 2)], _SNOW),
-    'mushroom': _v([e('mooshroom', 8, 4, 8)], []),
+    'mushroom': _v([e('mooshroom', 8, 4, 8)], [], []),
     'bare': _v([]),
     'hell': {'SpawnMonsters': [e('ghast', 50, 4, 4), e('zombified_piglin', 100, 4, 4), e('magma_cube', 2, 4, 4),
                                e('enderman', 1, 4, 4)]},
@@ -149,17 +150,18 @@ VANILLA_KIND = {}
 for kind, names in {
     'plains': 'Plains,Sunflower Plains', 'desert': 'Desert,DesertHills,Desert M',
     'hills': 'Extreme Hills,Extreme Hills Edge,Extreme Hills+,Extreme Hills M,Extreme Hills+ M',
-    'forest': 'Forest,ForestHills,Birch Forest,Birch Forest Hills,Birch Forest M,Birch Forest Hills M,Roofed Forest,'
-              'Roofed Forest M',
+    'forest': 'Forest,ForestHills',
+    'woods': 'Birch Forest,Birch Forest Hills,Birch Forest M,Birch Forest Hills M,Roofed Forest,Roofed Forest M',
     'flower': 'Flower Forest',
     'taiga': 'Taiga,TaigaHills,Taiga M,Cold Taiga,Cold Taiga Hills,Cold Taiga M,Mega Taiga,Mega Taiga Hills,'
-             'Mega Spruce Taiga,Mega Spruce Taiga Hills,Redwood Taiga Hills M',
-    'savanna': 'Savanna,Savanna M', 'savanna_plateau': 'Savanna Plateau,Savanna Plateau M',
-    'swamp': 'Swampland,Swampland M', 'jungle': 'Jungle,JungleHills,JungleEdge,Jungle M,JungleEdge M',
+             'Mega Spruce Taiga,Redwood Taiga Hills M',
+    'savanna': 'Savanna,Savanna M,Savanna Plateau M', 'savanna_plateau': 'Savanna Plateau',
+    'swamp': 'Swampland,Swampland M', 'jungle': 'Jungle,JungleHills,Jungle M', 'jungle_edge': 'JungleEdge,JungleEdge M',
     'snow': 'Ice Plains,Ice Mountains,Ice Plains Spikes', 'mushroom': 'MushroomIsland,MushroomIslandShore',
     'bare': 'Ocean,Deep Ocean,FrozenOcean,River,FrozenRiver,Beach,Stone Beach,Cold Beach,Mesa,Mesa Plateau,'
             'Mesa Plateau F,Mesa (Bryce),Mesa Plateau M,Mesa Plateau F M',
-    'hell': 'Hell', 'end': 'Sky', 'void': 'The Void'}.items():
+    # OTG looked the vanilla biome up by name, and 1.12.2 calls Mega Spruce Taiga Hills "Redwood Taiga Hills M".
+    'hell': 'Hell', 'end': 'Sky', 'void': 'The Void,Mega Spruce Taiga Hills'}.items():
     for _n in names.split(','):
         VANILLA_KIND[_n] = kind
 
