@@ -1,10 +1,10 @@
-# Asunder for OpenTerrainGenerator 0.6 (Minecraft 26.4.1)
+# Asunder for OpenTerrainGenerator 0.8 (Minecraft 26.4.1)
 
 A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from OTG 1.12. It adds no biomes, mobs, ores or structures. The original files are in the history (`master`).
 
 **Install:** copy `DimensionPresets/Asunder` and `WorldPresets/Asunder World.yaml` into the same folders in `config/OpenTerrainGenerator/`, then create a world with the type *Asunder World*.
 
-**Needs a fix in the mod.** OTG 0.6 does not see blocks that objects placed before, and all land in Asunder is placed by objects. With 0.6 itself the islands have no trees and no rocks, and no `Ore()` above Y 63. The preset is written for the corrected behaviour and needs no change afterwards.
+**Needs OTG 0.8.** All land in Asunder is placed by objects. OTG 0.6 does not see blocks that objects placed before, so its islands have no trees, no rocks and no `Ore()` above Y 63. OTG 0.7 repaired that, but makes the border biomes wider than 1.12 did.
 
 ## World
 - **Height 0 to 255**, as in the original, and not -64 to 319. There is no ground below the islands, so a deeper world would only be a longer fall.

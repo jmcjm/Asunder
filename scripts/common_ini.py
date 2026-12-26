@@ -13,7 +13,7 @@ def head(display, author, description, registry):
     w['Author'] = author
     w['Description'] = description
     w['MajorVersion'] = 0
-    w['MinorVersion'] = 2
+    w['MinorVersion'] = 3
     w['RegistryName'] = registry
     w['SelectableInWorldCreation'] = 'false'     # the WorldPreset is the entry players choose
     return w
