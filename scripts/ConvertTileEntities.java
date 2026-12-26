@@ -43,6 +43,9 @@ public class ConvertTileEntities {
                 if (result.getStringOr("Lock", "x").isEmpty()) {
                     result.remove("Lock");
                 }
+                // An item id without an item left the slot empty in 1.12; 26.4.1 reports it as an error.
+                result.getList("Items").ifPresent(items -> items.removeIf(
+                        item -> item instanceof CompoundTag tag && tag.getStringOr("id", "").equals("minecraft:air")));
                 Path target = out.resolve(in.relativize(file));
                 Files.createDirectories(target.getParent());
                 NbtIo.writeCompressed(result, target);

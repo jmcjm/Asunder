@@ -18,7 +18,8 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 - **`ReplacedBlocks`** is written out the way 1.12 applied it: the last entry for a block and height wins, and chains run to their end. Entries that swap a block for another colour or kind of itself (`STONE` to `STONE:5`) did nothing in 1.12 and are gone.
 - 1.12 replaced blocks after ores and plants were placed, OTG 0.6 while the islands are placed. Ores, plants and lakes therefore also accept the replaced block, and ores that were replaced themselves are split by height.
 - **Leaves** more than six blocks from a log in their object are persistent. In 1.12 they stayed, in 26.4.1 they would rot.
-- Doors, vines, skulls, flower pots, chests, spawners, signs and jukeboxes carry their 1.12 content.
+- Doors, vines, skulls, flower pots, chests, spawners, signs and jukeboxes carry their 1.12 content. Nine spawners without data made pigs in 1.12; they now name the pig, because an empty spawner stays empty in 26.4.1.
+- The dispenser of the stone shrines names an item 1.12 did not know, which left the slot empty. That entry is gone; the bones are still there.
 - `UnderWaterOre` patches are 1 to 2 blocks smaller in the file, because OTG 0.6 adds 2 to the radius. The rarity is lowered so that the area stays the same.
 
 ## Look

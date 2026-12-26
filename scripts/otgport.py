@@ -568,6 +568,7 @@ def write_ini(path, w, groups):
 
 # ------------------------------------------------------------------ objects
 
+PIG_SPAWNER = os.path.join('Structures', 'nbt', 'Spawner', 'Pig.nbt')
 DOORS = {64, 71, 193, 194, 195, 196, 197}
 WALL = {2: 'north', 3: 'south', 4: 'west', 5: 'east'}
 SIDES = ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))
@@ -593,6 +594,15 @@ def props(state):
 
 def with_props(n, p):
     return n + '[' + ','.join(f'{k}={p[k]}' for k in sorted(p)) + ']'
+
+
+def spawner_nbt(mob):
+    """Tile entity of a 26.4.1 spawner. Delays and ranges left out have the same defaults as in 1.12."""
+    text = lambda s: struct.pack('>H', len(s)) + s.encode()
+    string = lambda k, v: b'\x08' + text(k) + text(v)
+    data = b'\x0a' + text('') + string('id', 'minecraft:mob_spawner') + b'\x0a' + text('SpawnData')
+    data += b'\x0a' + text('entity') + string('id', mob) + b'\0\0\0'
+    return gzip.compress(data, mtime=0)
 
 
 def read_nbt(path):
@@ -655,6 +665,7 @@ class Objects:
                         self.files[key] = rel
         walk('')
         self.used_nbt = set()
+        self.made_nbt = {}
         self.extend = {}     # object name -> function(list of block ids) -> list, see Preset replaced checks
 
     def tile(self, rel, ref):
@@ -694,6 +705,10 @@ class Objects:
                 note('tile-entities', f'{rel}: {ref} on {st}: that block has no tile entity in 26.4.1')
                 return st, None
             self.used_nbt.add(path)
+        elif bid == 52:
+            # A 1.12 spawner without data made pigs; in 26.4.1 it is empty.
+            self.made_nbt[PIG_SPAWNER] = spawner_nbt('minecraft:pig')
+            ref = os.path.relpath(PIG_SPAWNER, os.path.dirname(rel))
         return st, ref
 
     def neighbours(self, rel, states, kinds):
@@ -851,3 +866,8 @@ class Objects:
             os.makedirs(os.path.dirname(p), exist_ok=True)
             with open(os.path.join(self.nbt, rel), 'rb') as f, open(p, 'wb') as g:
                 g.write(f.read())
+        for rel, data in self.made_nbt.items():
+            p = os.path.join(out, rel)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, 'wb') as f:
+                f.write(data)
