@@ -208,14 +208,19 @@ class Preset:
         for k in MOB_KEYS:
             for m in json.loads(s.get(k) or '[]'):
                 out[k].append({'mob': mob_id(m['mob']), 'weight': m['weight'], 'min': m['min'], 'max': m['max']})
-        parent = s.get('InheritMobsBiomeName', '')
+        # Without the line OTG took its default: a biome with a vanilla name inherited the vanilla list.
+        parent = s.get('InheritMobsBiomeName', name if name in VANILLA_KIND else '')
         if parent and name not in seen:
             if parent in self.biomes and parent != name:
                 base = self.mobs(parent, seen + (name,))
             else:
                 base = _KINDS[VANILLA_KIND[parent]]
+            vanilla = parent == name or parent not in self.biomes
             for k in MOB_KEYS:
                 have = {m['mob'] for m in out[k]}
+                # The names were compared as written, and Forge 1.12 called the horse "Horse": it is there twice.
+                if vanilla and '"EntityHorse"' in s.get(k, ''):
+                    have.discard('minecraft:horse')
                 out[k] = out[k] + [m for m in base.get(k, []) if m['mob'] not in have]
         return out
 
@@ -545,7 +550,8 @@ class Preset:
                   'RareBuildingType'):
             w[k] = s[k]
         w['WoodlandMansionsEnabled'] = s.get('WoodLandMansionsEnabled', 'false')
-        mobs = self.mobs(self.target(name))
+        # Until 2019 mobs spawned by the biome saved in the chunk, but the animals of a new chunk by the biome itself.
+        mobs = dict(self.mobs(self.target(name)), SpawnCreatures=self.mobs(name)['SpawnCreatures'])
         for k in ALL_MOB_KEYS:
             w[k] = json.dumps(mobs.get(k, []))
         w['InheritMobsBiomeName'] = ''

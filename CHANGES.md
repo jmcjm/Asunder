@@ -23,7 +23,8 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 - `UnderWaterOre` patches are 1 to 2 blocks smaller in the file, because OTG 0.6 adds 2 to the radius. The rarity is lowered so that the area stays the same.
 
 ## Look
-- Grass, leaves, water and sky have the colours the 1.12 client drew. It showed the biome named in `ReplaceToBiomeName`, and rain and mobs followed that biome too. Rain or dryness changed in 43 biomes for that reason.
+- Grass, leaves, water and sky have the colours the 1.12 client drew. It showed the biome named in `ReplaceToBiomeName`, and rain followed that biome too. Rain or dryness changed in 43 biomes for that reason.
+- **Mobs.** Monsters, bats and squid are those of the biome in `ReplaceToBiomeName` and animals those of the biome itself, because OTG of 2017 asked the saved biome for natural spawning and the real one for the animals of new land. Biomes with a vanilla name also have the vanilla mobs of 1.12.2 that their file does not name, such as husks and parrots; OTG added them where `InheritMobsBiomeName` is missing.
 - **Snow and ice.** The mod's own snow pass places nothing in OTG 0.6. Biomes where 1.12 could show snow (116 of 428) have the line `Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)`, which lets Minecraft do it. `BiomeTemperature` between 0.15 and 0.47 is lowered a little (0.2 to 0.1675, for example), because Minecraft now counts the cold of height from Y 80 instead of 64 and more slowly. That keeps the snow line where 1.12 had it, Y 94 in this example. Grass and leaves that take their colour from the temperature have the colour of the original temperature written out (Highlands and the three Uplands biomes).
 
 ## Left out
