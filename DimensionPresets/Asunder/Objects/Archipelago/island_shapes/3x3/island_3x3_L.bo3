@@ -1,0 +1,28 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 255
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: All
+MaxPercentageOutsideSourceBlock: 110
+OutsideSourceBlock: placeAnyway
+WeightedBranch(-15,0,-16,corner_1,WEST,10,corner_2,WEST,20,corner_3,WEST,20,corner_4,WEST,20,corner_5,WEST,20,corner_6,WEST,10,100)
+WeightedBranch(17,0,-15,corner_1,NORTH,10,corner_2,NORTH,20,corner_3,NORTH,20,corner_4,NORTH,20,corner_5,NORTH,20,corner_6,NORTH,10,100)
+WeightedBranch(1,0,-16,edge_1,WEST,30,edge_2,WEST,30,edge_3,WEST,30,edge_4,WEST,10,100)
+WeightedBranch(16,0,1,corner_1,EAST,10,corner_2,EAST,20,corner_3,EAST,20,corner_4,EAST,20,corner_5,EAST,20,corner_6,EAST,10,100)
+WeightedBranch(1,0,1,landmass_corner_1,NORTH,34,landmass_corner_2,NORTH,33,landmass_corner_3,NORTH,33,100)
+WeightedBranch(-16,0,0,edge_1,SOUTH,30,edge_2,SOUTH,30,edge_3,SOUTH,30,edge_4,SOUTH,10,100)
+WeightedBranch(0,0,17,corner_1,EAST,10,corner_2,EAST,20,corner_3,EAST,20,corner_4,EAST,20,corner_5,EAST,20,corner_6,EAST,10,100)
+WeightedBranch(-16,0,16,corner_1,SOUTH,10,corner_2,SOUTH,20,corner_3,SOUTH,20,corner_4,SOUTH,20,corner_5,SOUTH,20,corner_6,SOUTH,10,100)

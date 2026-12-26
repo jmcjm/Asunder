@@ -1,0 +1,21 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 50
+MaxHeight: 140
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: All
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: dontPlace
+WeightedBranch(0,0,0,island_4x4_V,NORTH,5,island_4x4_T,NORTH,5,island_4x3_J,NORTH,17,island_4x3_L,NORTH,17,island_4x2,NORTH,10,island_3x3,NORTH,4,island_3x3_L,NORTH,15,island_3x3_V,NORTH,15,island_3x2,NORTH,8,island_2x2,NORTH,4)

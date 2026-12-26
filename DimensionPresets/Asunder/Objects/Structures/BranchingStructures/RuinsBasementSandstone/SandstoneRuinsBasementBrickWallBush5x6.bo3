@@ -1,0 +1,80 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 52
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-2,-1,-1,minecraft:sandstone)
+Block(-2,-1,0,minecraft:sandstone)
+Block(-2,0,-1,minecraft:sandstone)
+Block(-2,0,0,minecraft:sandstone)
+Block(-2,1,-1,minecraft:sandstone)
+Block(-2,1,0,minecraft:sandstone)
+Block(-1,-1,-2,minecraft:sandstone)
+Block(-1,-1,-1,minecraft:sandstone)
+Block(-1,-1,0,minecraft:sandstone)
+Block(-1,0,-2,minecraft:sandstone)
+Block(-1,0,-1,minecraft:sandstone)
+Block(-1,0,0,minecraft:sandstone)
+Block(-1,1,-2,minecraft:gravel)
+Block(-1,1,-1,minecraft:sandstone)
+Block(-1,1,0,minecraft:sandstone)
+Block(-1,1,1,minecraft:sandstone)
+RandomBlock(-1,2,-1,minecraft:cut_sandstone,33,minecraft:mossy_stone_bricks,33,minecraft:cracked_stone_bricks,33,minecraft:air,0)
+RandomBlock(-1,2,0,minecraft:cut_sandstone,33,minecraft:mossy_stone_bricks,33,minecraft:cracked_stone_bricks,33,minecraft:air,0)
+Block(0,-1,-3,minecraft:sandstone)
+Block(0,-1,-2,minecraft:sandstone)
+Block(0,-1,-1,minecraft:sandstone)
+Block(0,-1,0,minecraft:sandstone)
+Block(0,-1,1,minecraft:sandstone)
+Block(0,-1,2,minecraft:sandstone)
+Block(0,0,-3,minecraft:sandstone)
+Block(0,0,-2,minecraft:sandstone)
+Block(0,0,-1,minecraft:sandstone)
+Block(0,0,0,minecraft:sandstone)
+Block(0,0,1,minecraft:sandstone)
+Block(0,0,2,minecraft:sandstone)
+Block(0,1,-3,minecraft:sandstone)
+Block(0,1,-2,minecraft:sand)
+Block(0,1,-1,minecraft:sandstone)
+Block(0,1,0,minecraft:sandstone)
+Block(0,1,1,minecraft:sandstone)
+Block(0,1,2,minecraft:sandstone)
+Block(0,2,-1,minecraft:sandstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false])
+Block(0,2,0,minecraft:sandstone_stairs)
+Block(1,-1,-1,minecraft:sandstone)
+Block(1,-1,0,minecraft:sandstone)
+Block(1,-1,1,minecraft:sandstone)
+Block(1,-1,2,minecraft:sandstone)
+Block(1,0,-1,minecraft:sandstone)
+Block(1,0,0,minecraft:sandstone)
+Block(1,0,1,minecraft:sandstone)
+Block(1,0,2,minecraft:sandstone)
+Block(1,1,-1,minecraft:sandstone)
+Block(1,1,0,minecraft:sand)
+Block(1,1,1,minecraft:sand)
+Block(1,1,2,minecraft:sandstone)
+Block(1,2,-1,minecraft:cut_sandstone)
+Block(1,2,0,minecraft:cut_sandstone)
+RandomBlock(1,2,2,minecraft:cut_sandstone,33,minecraft:mossy_stone_bricks,33,minecraft:cracked_stone_bricks,33,minecraft:air,0)
+RandomBlock(1,3,-1,minecraft:cut_sandstone,33,minecraft:mossy_stone_bricks,33,minecraft:cracked_stone_bricks,33,minecraft:air,0)
+RandomBlock(1,3,0,minecraft:cut_sandstone,33,minecraft:mossy_stone_bricks,33,minecraft:cracked_stone_bricks,33,minecraft:air,0)
+Block(2,-1,0,minecraft:sandstone)
+Block(2,-1,1,minecraft:sandstone)
+Block(2,0,0,minecraft:sandstone)
+Block(2,0,1,minecraft:sandstone)
+Block(2,1,0,minecraft:sandstone)
+Block(2,1,1,minecraft:sandstone)
+BlockCheckNot(0,0,0,minecraft:water)
+BlockCheckNot(0,0,0,minecraft:oak_log,minecraft:spruce_log,minecraft:birch_log,minecraft:jungle_log,minecraft:oak_wood,minecraft:spruce_wood,minecraft:birch_wood,minecraft:jungle_wood)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:sandstone,minecraft:chiseled_sandstone,minecraft:cut_sandstone,minecraft:orange_terracotta)

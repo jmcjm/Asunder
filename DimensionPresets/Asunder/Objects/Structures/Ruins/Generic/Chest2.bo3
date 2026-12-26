@@ -1,0 +1,17 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+RandomBlock(0,0,0,minecraft:chest,../../nbt/Chests/Epic1.nbt,25,minecraft:chest,../../nbt/Chests/Epic2.nbt,25,minecraft:chest,../../nbt/Chests/Epic3.nbt,25,minecraft:chest,../../nbt/Chests/Epic4.nbt,25,minecraft:chest,../../nbt/Chests/Epic5.nbt,25,minecraft:chest,../../nbt/Chests/Epic6.nbt,25,minecraft:chest,../../nbt/Chests/Epic7.nbt,25,minecraft:chest,../../nbt/Chests/Epic8.nbt,25,minecraft:chest,../../nbt/Chests/Epic9.nbt,25,minecraft:chest,../../nbt/Chests/Epic10.nbt,25,minecraft:chest,../../nbt/Chests/Epic11.nbt,25,minecraft:chest,../../nbt/Chests/Epic12.nbt,25,minecraft:chest,../../nbt/Chests/Epic13.nbt,25,minecraft:chest,../../nbt/Chests/Epic14.nbt,25,minecraft:chest,../../nbt/Chests/Epic15.nbt,100)

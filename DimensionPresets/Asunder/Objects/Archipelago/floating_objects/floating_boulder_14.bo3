@@ -1,0 +1,22 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 3.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 240
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 110
+OutsideSourceBlock: dontPlace
+Block(0,1,0,minecraft:grass_block)
+Block(0,0,0,minecraft:stone)

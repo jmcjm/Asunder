@@ -1,0 +1,27 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestSolidBlock
+MinHeight: 40
+MaxHeight: 53
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+BlockCheck(0,0,0,minecraft:water)
+BlockCheck(0,-1,0,Solid)
+WeightedBranch(0,0,0,mountain1V4,NORTH,1,mountain2V4,NORTH,1,mountain3V4,NORTH,1,mountain4V4,NORTH,1,mountain5V4,NORTH,1,mountain6V4,NORTH,1,6)
+WeightedBranch(0,0,16,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(25,0,1,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(11,0,35,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(-19,0,3,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(21,0,25,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(-15,0,-16,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(14,0,-26,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)
+WeightedBranch(-32,0,24,ArchStoneRiver1,NORTH,10,ArchStoneRiver2,NORTH,10,ArchStoneRiver3,NORTH,10,ArchStoneRiver4,NORTH,10,ArchStoneRiver5,NORTH,10,ArchStoneRiver6,NORTH,10,ArchStoneRiver7,NORTH,10,70)

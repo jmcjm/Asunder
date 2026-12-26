@@ -1,0 +1,28 @@
+Author: MC_Pitman
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 100
+MaxBranchDepth: 6
+ExcludedBiomes: All
+SourceBlocks: minecraft:sand,minecraft:red_sand,minecraft:orange_terracotta
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+RandomBlock(-1,-1,-1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(-1,-1,0,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(-1,-1,1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(0,-1,-1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(0,-1,0,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(0,-1,1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(1,-1,-1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(1,-1,0,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+RandomBlock(1,-1,1,minecraft:cobblestone,33,minecraft:sandstone,33,minecraft:gravel,33,minecraft:sand,100)
+WeightedBranch(0,0,4,SandstoneRuinsBasementWall2x3,EAST,25,SandstoneRuinsBasementWall1x1,EAST,25,SandstoneRuinsBasementCobble1x1,EAST,25,SandstoneRuinsBasementCobblestone2x2,EAST,25,SandRuinsPathEnd,NORTH,25,150)
+WeightedBranch(0,0,-4,SandstoneRuinsBasementWall2x3,EAST,25,SandstoneRuinsBasementWall1x1,EAST,25,SandstoneRuinsBasementCobble1x1,EAST,25,SandstoneRuinsBasementCobblestone2x2,EAST,25,SandRuinsPathEnd,NORTH,25,150)
+WeightedBranch(3,-1,0,SandRuinsPathE,NORTH,80,SandstoneRuinsBasement1,NORTH,5,SandstoneRuinsBasement2,NORTH,5,SandstoneRuinsBasement3,NORTH,5,SandstoneRuinsBasement4,NORTH,5,SandstoneRuinedVillageHouse1,NORTH,5,SandstoneRuinedVillageHouse2,NORTH,5,SandstoneRuinedVillageHouse3,NORTH,5,SandstoneRuinedVillageHouse4,NORTH,5,SandstoneRuinedVillageHouse5,NORTH,5,125)

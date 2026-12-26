@@ -1,0 +1,90 @@
+ConfigVersion: 3
+BiomeSize: 8
+BiomeRarity: 50
+BiomeMapColor: 0xFA9418
+IsleInBiomes: Ocean, Deep Ocean
+BiomeSizeWhenIsle: 8
+BiomeRarityWhenIsle: 50
+BorderInBiomes:
+NotBorderNear:
+BiomeSizeWhenBorder: 8
+RiverBiome:
+BiomeHeight: -1.0
+BiomeVolatility: 0.8
+SmoothRadius: 4
+CustomHeightControlSmoothRadius: 0
+PeakFactor: 0.0
+ValleyFactor: 0.0
+Volatility1: 0.4
+Volatility2: 0.4
+VolatilityWeight1: 48.0
+VolatilityWeight2: -45.6
+DisableBiomeHeight: true
+CustomHeightControl: -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0
+StoneBlock: minecraft:air
+SurfaceBlock: minecraft:air
+GroundBlock: minecraft:air
+SurfaceAndGroundControl:
+ReplacedBlocks: (minecraft:dirt,minecraft:prismarine,52,60),(minecraft:dirt,minecraft:diorite,61,200),(minecraft:coarse_dirt,minecraft:prismarine,52,60),(minecraft:coarse_dirt,minecraft:diorite,61,200),(minecraft:podzol,minecraft:prismarine,52,60),(minecraft:podzol,minecraft:diorite,61,200),(minecraft:sand,minecraft:prismarine,55,60),(minecraft:sand,minecraft:diorite,61,200),(minecraft:red_sand,minecraft:prismarine,55,60),(minecraft:red_sand,minecraft:diorite,61,200),(minecraft:stone,minecraft:prismarine,30,60),(minecraft:granite,minecraft:prismarine,30,60),(minecraft:polished_granite,minecraft:prismarine,30,60),(minecraft:diorite,minecraft:prismarine,30,60),(minecraft:polished_diorite,minecraft:prismarine,30,60),(minecraft:andesite,minecraft:prismarine,30,60),(minecraft:polished_andesite,minecraft:prismarine,30,60)
+UseWorldWaterLevel: true
+WaterBlock: minecraft:water
+IceBlock: minecraft:ice
+CooledLavaBlock: minecraft:lava
+BiomeTemperature: 2.0
+BiomeWetness: 0.3
+SkyColor: 0x7DA2FF
+WaterColor: 0x3F76E4
+GrassColor: 0x8AB689
+FoliageColor: 0x6DA36B
+GrassColorModifier: None
+StrongholdsEnabled: false
+OceanMonumentsEnabled: false
+NetherFortressesEnabled: false
+VillageType: disabled
+MineshaftType: disabled
+RareBuildingType: disabled
+WoodlandMansionsEnabled: false
+SpawnMonsters: [{"mob": "minecraft:spider", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:zombie", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:skeleton", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:creeper", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:slime", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 10, "min": 1, "max": 4}, {"mob": "minecraft:witch", "weight": 5, "min": 1, "max": 1}]
+SpawnCreatures: [{"mob": "minecraft:sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "minecraft:pig", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:cow", "weight": 8, "min": 4, "max": 4}]
+SpawnWaterCreatures: [{"mob": "minecraft:squid", "weight": 10, "min": 4, "max": 4}]
+SpawnAmbientCreatures: [{"mob": "minecraft:bat", "weight": 10, "min": 8, "max": 8}]
+SpawnMiscCreatures: []
+SpawnAxolotls: []
+SpawnUndergroundWaterCreatures: []
+SpawnWaterAmbientCreatures: []
+InheritMobsBiomeName:
+BiomeTags:
+BiomeType: OVERWORLD
+CustomStructure(island_large,1.5,island_medium,1.0,island_small,0.75,island_tiny,4.0,fragment,40.0,RiverRocks,0.5)
+Ore(minecraft:diorite,48,16,100.0,154,165,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:diorite,48,16,100.0,154,165,minecraft:grass_block)
+Ore(minecraft:prismarine,48,16,100.0,141,153,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:prismarine,48,16,100.0,141,153,minecraft:grass_block)
+Ore(minecraft:diorite,48,16,100.0,128,140,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:diorite,48,16,100.0,128,140,minecraft:grass_block)
+Ore(minecraft:prismarine,48,16,100.0,115,127,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:prismarine,48,16,100.0,115,127,minecraft:grass_block)
+Ore(minecraft:diorite,48,16,100.0,103,114,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:diorite,48,16,100.0,103,114,minecraft:grass_block)
+Ore(minecraft:prismarine,48,16,100.0,90,102,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:prismarine,48,16,100.0,90,102,minecraft:grass_block)
+Ore(minecraft:diorite,48,6,88.888889,0,29,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:prismarine,48,6,91.851852,30,60,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:prismarine)
+Ore(minecraft:diorite,48,6,85.925926,61,89,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:diorite)
+Ore(minecraft:diorite,48,6,88.888889,0,29,minecraft:grass_block)
+Ore(minecraft:prismarine,48,6,91.851852,30,60,minecraft:grass_block)
+Ore(minecraft:diorite,48,6,85.925926,61,89,minecraft:grass_block)
+Vein(minecraft:coal_ore,10,30,100.0,12,18,75,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:prismarine)
+Vein(minecraft:iron_ore,10,30,90.0,12,18,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:prismarine)
+Vein(minecraft:gold_ore,10,30,75.0,8,14,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Vein(minecraft:redstone_ore,10,30,75.0,8,18,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Vein(minecraft:lapis_ore,10,30,75.0,8,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Vein(minecraft:diamond_ore,10,20,50.0,4,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:prismarine)
+Vein(minecraft:emerald_ore,10,20,50.0,4,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:prismarine)
+Ore(minecraft:coal_ore,12,15,100.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:prismarine)
+Ore(minecraft:iron_ore,8,15,90.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:prismarine)
+Ore(minecraft:gold_ore,8,6,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Ore(minecraft:redstone_ore,8,8,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Ore(minecraft:diamond_ore,8,4,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:prismarine)
+Ore(minecraft:lapis_ore,8,8,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:prismarine)
+Ore(minecraft:emerald_ore,8,4,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:prismarine)

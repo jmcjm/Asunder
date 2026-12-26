@@ -1,0 +1,12 @@
+Version: 1
+MajorVersion: 0
+MinorVersion: 1
+DisplayName: "Asunder World"
+Description: "Biome Bundle's biomes on floating islands above the void"
+
+Overworld:
+  PresetFolderName: "Asunder"
+
+Settings:
+  GenerateStructures: true
+  BonusChest: false

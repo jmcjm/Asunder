@@ -1,0 +1,18 @@
+Author: MC_Pitman
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 0
+MaxHeight: 90
+MaxBranchDepth: 20
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,DngS1-1,NORTH,10,DngS1-2,NORTH,10,DngS1-3,NORTH,10,DngS1-4,NORTH,10,DngS1-5,NORTH,10,DngS1-6,NORTH,10,DngS1-7,NORTH,10,70)
+WeightedBranch(0,0,16,DngS1,NORTH,30,DngS2,NORTH,20,DngS3,NORTH,20,DngS4,NORTH,40,110)

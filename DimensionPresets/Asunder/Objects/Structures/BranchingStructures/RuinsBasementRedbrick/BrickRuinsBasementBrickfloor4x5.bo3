@@ -1,0 +1,65 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 52
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-2,-2,-1,minecraft:stone)
+Block(-2,-1,-1,minecraft:stone)
+Block(-2,0,-1,minecraft:stone)
+Block(-1,-2,-2,minecraft:stone)
+Block(-1,-2,-1,minecraft:bricks)
+Block(-1,-2,0,minecraft:bricks)
+Block(-1,-2,1,minecraft:bricks)
+Block(-1,-1,-2,minecraft:stone)
+Block(-1,-1,-1,minecraft:bricks)
+Block(-1,-1,0,minecraft:bricks)
+Block(-1,-1,1,minecraft:bricks)
+Block(-1,0,-2,minecraft:stone)
+Block(-1,0,-1,minecraft:dirt)
+Block(-1,0,0,minecraft:bricks)
+Block(-1,0,1,minecraft:stone)
+RandomBlock(-1,1,-2,minecraft:bricks,10,minecraft:bricks,60)
+Block(-1,1,-1,minecraft:short_grass)
+Block(-1,1,1,minecraft:cobblestone)
+Block(0,-2,-2,minecraft:stone)
+Block(0,-2,-1,minecraft:bricks)
+Block(0,-2,0,minecraft:bricks)
+Block(0,-2,1,minecraft:bricks)
+Block(0,-1,-2,minecraft:stone)
+Block(0,-1,-1,minecraft:bricks)
+Block(0,-1,0,minecraft:bricks)
+Block(0,-1,1,minecraft:bricks)
+Block(0,0,-2,minecraft:stone)
+Block(0,0,-1,minecraft:bricks)
+Block(0,0,0,minecraft:cobblestone)
+Block(0,0,1,minecraft:bricks)
+RandomBlock(0,1,1,minecraft:bricks,10,minecraft:bricks,60)
+Block(1,-2,-1,minecraft:stone)
+Block(1,-2,0,minecraft:bricks)
+Block(1,-2,1,minecraft:stone)
+Block(1,-1,-1,minecraft:stone)
+Block(1,-1,0,minecraft:bricks)
+Block(1,-1,1,minecraft:stone)
+Block(1,0,-1,minecraft:gravel)
+Block(1,0,0,minecraft:bricks)
+Block(1,0,1,minecraft:stone)
+Block(1,1,0,minecraft:brick_slab)
+Block(2,-2,0,minecraft:stone)
+Block(2,-1,0,minecraft:stone)
+Block(2,0,0,minecraft:stone)
+BlockCheckNot(0,0,0,minecraft:water)
+BlockCheckNot(0,0,0,minecraft:oak_log,minecraft:spruce_log,minecraft:birch_log,minecraft:jungle_log,minecraft:oak_wood,minecraft:spruce_wood,minecraft:birch_wood,minecraft:jungle_wood)
+BlockCheck(0,-1,0,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:gravel)
+Branch(-3,0,3,BrickRuinsBasementBrickFloor1x2,NORTH,40,BrickRuinsBasementWall1x1,NORTH,40,BrickRuinsBasementTorch1x1,NORTH,40)
+Branch(3,0,-3,BrickRuinsBasementWall1x1,NORTH,40)

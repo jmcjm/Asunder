@@ -1,0 +1,17 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 36
+MaxHeight: 45
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:gravel,minecraft:clay,minecraft:coal_ore,minecraft:iron_ore,minecraft:gold_ore,minecraft:redstone_ore,minecraft:diamond_ore,minecraft:lapis_ore,minecraft:emerald_ore,minecraft:vine,minecraft:sandstone,minecraft:chiseled_sandstone,minecraft:cut_sandstone
+MaxPercentageOutsideSourceBlock: 5
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,BushCave1,NORTH,20,BushCave2,NORTH,20,BushCave3,NORTH,20,60)

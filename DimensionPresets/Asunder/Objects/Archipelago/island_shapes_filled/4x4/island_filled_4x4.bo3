@@ -1,0 +1,92 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 255
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: All
+MaxPercentageOutsideSourceBlock: 110
+OutsideSourceBlock: placeAnyway
+BlockCheck(-40,-12,-32,minecraft:air)
+BlockCheck(-40,-8,-32,minecraft:air)
+BlockCheck(-40,-4,-32,minecraft:air)
+BlockCheck(-40,0,-32,minecraft:air)
+BlockCheck(-40,4,-32,minecraft:air)
+BlockCheck(-40,8,-32,minecraft:air)
+BlockCheck(-40,12,-32,minecraft:air)
+BlockCheck(-24,-12,-32,minecraft:air)
+BlockCheck(-24,-8,-32,minecraft:air)
+BlockCheck(-24,-4,-32,minecraft:air)
+BlockCheck(-24,0,-32,minecraft:air)
+BlockCheck(-24,4,-32,minecraft:air)
+BlockCheck(-24,8,-32,minecraft:air)
+BlockCheck(-24,12,-32,minecraft:air)
+BlockCheck(-8,-12,-32,minecraft:air)
+BlockCheck(-8,-8,-32,minecraft:air)
+BlockCheck(-8,-4,-32,minecraft:air)
+BlockCheck(-8,0,-32,minecraft:air)
+BlockCheck(-8,4,-32,minecraft:air)
+BlockCheck(-8,8,-32,minecraft:air)
+BlockCheck(-8,12,-32,minecraft:air)
+BlockCheck(0,-12,-32,minecraft:air)
+BlockCheck(0,-8,-32,minecraft:air)
+BlockCheck(0,-4,-32,minecraft:air)
+BlockCheck(0,0,-32,minecraft:air)
+BlockCheck(0,4,-32,minecraft:air)
+BlockCheck(0,8,-32,minecraft:air)
+BlockCheck(0,12,-32,minecraft:air)
+BlockCheck(-24,-12,32,minecraft:air)
+BlockCheck(-24,-8,32,minecraft:air)
+BlockCheck(-24,-4,32,minecraft:air)
+BlockCheck(-24,0,32,minecraft:air)
+BlockCheck(-24,4,32,minecraft:air)
+BlockCheck(-24,8,32,minecraft:air)
+BlockCheck(-24,12,32,minecraft:air)
+BlockCheck(0,-12,0,minecraft:air)
+BlockCheck(0,-8,0,minecraft:air)
+BlockCheck(0,-4,0,minecraft:air)
+BlockCheck(0,0,0,minecraft:air)
+BlockCheck(0,4,0,minecraft:air)
+BlockCheck(0,8,0,minecraft:air)
+BlockCheck(0,12,0,minecraft:air)
+BlockCheck(24,-12,-32,minecraft:air)
+BlockCheck(24,-8,-32,minecraft:air)
+BlockCheck(24,-4,-32,minecraft:air)
+BlockCheck(24,0,-32,minecraft:air)
+BlockCheck(24,4,-32,minecraft:air)
+BlockCheck(24,8,-32,minecraft:air)
+BlockCheck(24,12,-32,minecraft:air)
+BlockCheck(24,-12,32,minecraft:air)
+BlockCheck(24,-8,32,minecraft:air)
+BlockCheck(24,-4,32,minecraft:air)
+BlockCheck(24,0,32,minecraft:air)
+BlockCheck(24,4,32,minecraft:air)
+BlockCheck(24,8,32,minecraft:air)
+BlockCheck(24,12,32,minecraft:air)
+WeightedBranch(-31,0,-24,corner_filled_1,WEST,10,corner_filled_2,WEST,20,corner_filled_3,WEST,20,corner_filled_4,WEST,20,corner_filled_5,WEST,20,corner_filled_6,WEST,10)
+WeightedBranch(17,0,-23,corner_filled_1,NORTH,10,corner_filled_2,NORTH,20,corner_filled_3,NORTH,20,corner_filled_4,NORTH,20,corner_filled_5,NORTH,20,corner_filled_6,NORTH,10)
+WeightedBranch(1,0,-24,edge_filled_1,WEST,30,edge_filled_2,WEST,30,edge_filled_3,WEST,30,edge_filled_4,WEST,10)
+WeightedBranch(-15,0,-24,edge_filled_1,WEST,30,edge_filled_2,WEST,30,edge_filled_3,WEST,30,edge_filled_4,WEST,10)
+WeightedBranch(17,0,-7,edge_filled_1,NORTH,30,edge_filled_2,NORTH,30,edge_filled_3,NORTH,30,edge_filled_4,NORTH,10)
+WeightedBranch(17,0,9,edge_filled_1,NORTH,30,edge_filled_2,NORTH,30,edge_filled_3,NORTH,30,edge_filled_4,NORTH,10)
+WeightedBranch(1,-1,-7,landmass_filled_1,NORTH,100)
+WeightedBranch(1,-1,9,landmass_filled_1,NORTH,100)
+WeightedBranch(-15,-1,-7,landmass_filled_1,NORTH,100)
+WeightedBranch(-15,-1,9,landmass_filled_1,NORTH,100)
+WeightedBranch(-32,0,-8,edge_filled_1,SOUTH,30,edge_filled_2,SOUTH,30,edge_filled_3,SOUTH,30,edge_filled_4,SOUTH,10)
+WeightedBranch(-32,0,8,edge_filled_1,SOUTH,30,edge_filled_2,SOUTH,30,edge_filled_3,SOUTH,30,edge_filled_4,SOUTH,10)
+WeightedBranch(0,0,25,edge_filled_1,EAST,30,edge_filled_2,EAST,30,edge_filled_3,EAST,30,edge_filled_4,EAST,10)
+WeightedBranch(-16,0,25,edge_filled_1,EAST,30,edge_filled_2,EAST,30,edge_filled_3,EAST,30,edge_filled_4,EAST,10)
+WeightedBranch(16,0,25,corner_filled_1,EAST,10,corner_filled_2,EAST,20,corner_filled_3,EAST,20,corner_filled_4,EAST,20,corner_filled_5,EAST,20,corner_filled_6,EAST,10)
+WeightedBranch(-32,0,24,corner_filled_1,SOUTH,10,corner_filled_2,SOUTH,20,corner_filled_3,SOUTH,20,corner_filled_4,SOUTH,20,corner_filled_5,SOUTH,20,corner_filled_6,SOUTH,10)

@@ -1,0 +1,32 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 3.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 63
+MaxHeight: 64
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(0,0,0,minecraft:snow_block)
+Block(0,1,0,minecraft:red_terracotta)
+Block(0,2,0,minecraft:snow_block)
+Block(0,3,0,minecraft:red_terracotta)
+Block(0,4,0,minecraft:snow_block)
+Block(0,5,0,minecraft:red_terracotta)
+Block(0,6,0,minecraft:snow_block)
+Block(0,7,0,minecraft:red_terracotta)
+Block(0,7,4,minecraft:red_terracotta)
+Block(0,8,0,minecraft:snow_block)
+Block(0,8,1,minecraft:red_terracotta)
+Block(0,8,3,minecraft:red_terracotta)
+Block(0,8,4,minecraft:snow_block)
+Block(0,9,1,minecraft:snow_block)
+Block(0,9,2,minecraft:red_terracotta)
+Block(0,9,3,minecraft:snow_block)

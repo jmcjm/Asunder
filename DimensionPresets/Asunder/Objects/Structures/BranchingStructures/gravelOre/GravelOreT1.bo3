@@ -1,0 +1,37 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 50.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 0
+MaxHeight: 256
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: dontPlace
+Block(0,0,0,minecraft:gravel)
+WeightedBranch(0,0,0,GravelOreT2,NORTH,20.0,GoldOreT1,NORTH,4880.0,IronOreT1,NORTH,597810.0,CoalOreT1,NORTH,4.902205E7,120.0)
+Branch(0,1,0,GravelOreT3,NORTH,50.0)
+Branch(1,0,0,GravelOreT2,NORTH,50.0)
+Branch(0,0,1,GravelOreT2,NORTH,70.0)
+Branch(1,1,0,GravelOreT3,NORTH,70.0)
+Branch(0,1,1,GravelOreT3,NORTH,50.0)
+Branch(-1,0,0,GravelOreT2,NORTH,50.0)
+Branch(0,0,-1,GravelOreT2,NORTH,70.0)
+Branch(-1,1,0,GravelOreT3,NORTH,70.0)
+Branch(0,1,-1,GravelOreT3,NORTH,50.0)
+Branch(-1,0,2,GravelOreT3,NORTH,50.0)
+Branch(-1,0,1,GravelOreT3,NORTH,50.0)
+Branch(0,1,-1,GravelOreT3,NORTH,50.0)
+Branch(2,0,-2,GravelOreT3,NORTH,50.0)
+Branch(-2,0,3,GravelOreT3,NORTH,50.0)
+Branch(-4,0,-3,GravelOreT3,NORTH,50.0)

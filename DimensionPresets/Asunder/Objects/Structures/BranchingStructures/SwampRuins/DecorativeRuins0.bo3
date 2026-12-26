@@ -1,0 +1,24 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block,minecraft:terracotta,minecraft:clay,minecraft:sand,minecraft:red_sand,minecraft:gravel,minecraft:cobblestone,minecraft:mossy_cobblestone
+MaxPercentageOutsideSourceBlock: 10
+OutsideSourceBlock: placeAnyway
+BlockCheck(0,-1,0,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+WeightedBranch(0,-1,0,DecorativeRuinsPath1,NORTH,100,100)
+WeightedBranch(32,0,2,DecorativeRuins1,NORTH,10,DecorativeRuins2,NORTH,10,DecorativeRuins3,NORTH,10,60)
+WeightedBranch(-6,0,-2,DecorativeRuins4,NORTH,10,DecorativeRuins5,NORTH,10,DecorativeRuins6,NORTH,10,60)
+WeightedBranch(16,0,6,DecorativeRuins7,NORTH,10,DecorativeRuins8,NORTH,10,DecorativeRuins9,NORTH,10,60)
+WeightedBranch(-2,0,-16,DecorativeRuins10,NORTH,10,DecorativeRuins11,NORTH,10,DecorativeRuins12,NORTH,10,60)
+WeightedBranch(6,0,-32,DecorativeRuins13,NORTH,10,DecorativeRuins14,NORTH,10,StoneShrine1,NORTH,10,60)
+WeightedBranch(10,0,-64,StoneShrineBranching,NORTH,50)

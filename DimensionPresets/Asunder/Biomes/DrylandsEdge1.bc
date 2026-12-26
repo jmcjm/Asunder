@@ -1,0 +1,193 @@
+ConfigVersion: 3
+BiomeSize: 11
+BiomeRarity: 100
+BiomeMapColor: 0x000000
+IsleInBiomes:
+BiomeSizeWhenIsle: 11
+BiomeRarityWhenIsle: 100
+BorderInBiomes: DrylandsIsle
+NotBorderNear:
+BiomeSizeWhenBorder: 11
+RiverBiome:
+BiomeHeight: -1.0
+BiomeVolatility: 0.1
+SmoothRadius: 1
+CustomHeightControlSmoothRadius: 0
+PeakFactor: 4.0
+ValleyFactor: 1.0
+Volatility1: 0.333333
+Volatility2: 0.285714
+VolatilityWeight1: 36.0
+VolatilityWeight2: -48.0
+DisableBiomeHeight: true
+CustomHeightControl: -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0
+StoneBlock: minecraft:air
+SurfaceBlock: minecraft:air
+GroundBlock: minecraft:air
+SurfaceAndGroundControl:
+ReplacedBlocks: (minecraft:stone,minecraft:cyan_terracotta,61,62),(minecraft:stone,minecraft:cyan_terracotta,65,65),(minecraft:stone,minecraft:cyan_terracotta,69,69),(minecraft:stone,minecraft:cyan_terracotta,71,71),(minecraft:stone,minecraft:cyan_terracotta,77,78),(minecraft:stone,minecraft:cyan_terracotta,85,85),(minecraft:stone,minecraft:cyan_terracotta,87,87),(minecraft:stone,minecraft:cyan_terracotta,93,94),(minecraft:stone,minecraft:cyan_terracotta,98,98),(minecraft:stone,minecraft:cyan_terracotta,102,103),(minecraft:stone,minecraft:cyan_terracotta,110,110),(minecraft:granite,minecraft:cyan_terracotta,61,62),(minecraft:granite,minecraft:cyan_terracotta,65,65),(minecraft:granite,minecraft:cyan_terracotta,69,69),(minecraft:granite,minecraft:cyan_terracotta,71,71),(minecraft:granite,minecraft:cyan_terracotta,77,78),(minecraft:granite,minecraft:cyan_terracotta,85,85),(minecraft:granite,minecraft:cyan_terracotta,87,87),(minecraft:granite,minecraft:cyan_terracotta,93,94),(minecraft:granite,minecraft:cyan_terracotta,98,98),(minecraft:granite,minecraft:cyan_terracotta,102,103),(minecraft:granite,minecraft:cyan_terracotta,110,110),(minecraft:polished_granite,minecraft:cyan_terracotta,61,62),(minecraft:polished_granite,minecraft:cyan_terracotta,65,65),(minecraft:polished_granite,minecraft:cyan_terracotta,69,69),(minecraft:polished_granite,minecraft:cyan_terracotta,71,71),(minecraft:polished_granite,minecraft:cyan_terracotta,77,78),(minecraft:polished_granite,minecraft:cyan_terracotta,85,85),(minecraft:polished_granite,minecraft:cyan_terracotta,87,87),(minecraft:polished_granite,minecraft:cyan_terracotta,93,94),(minecraft:polished_granite,minecraft:cyan_terracotta,98,98),(minecraft:polished_granite,minecraft:cyan_terracotta,102,103),(minecraft:polished_granite,minecraft:cyan_terracotta,110,110),(minecraft:diorite,minecraft:cyan_terracotta,61,62),(minecraft:diorite,minecraft:cyan_terracotta,65,65),(minecraft:diorite,minecraft:cyan_terracotta,69,69),(minecraft:diorite,minecraft:cyan_terracotta,71,71),(minecraft:diorite,minecraft:cyan_terracotta,77,78),(minecraft:diorite,minecraft:cyan_terracotta,85,85),(minecraft:diorite,minecraft:cyan_terracotta,87,87),(minecraft:diorite,minecraft:cyan_terracotta,93,94),(minecraft:diorite,minecraft:cyan_terracotta,98,98),(minecraft:diorite,minecraft:cyan_terracotta,102,103),(minecraft:diorite,minecraft:cyan_terracotta,110,110),(minecraft:polished_diorite,minecraft:cyan_terracotta,61,62),(minecraft:polished_diorite,minecraft:cyan_terracotta,65,65),(minecraft:polished_diorite,minecraft:cyan_terracotta,69,69),(minecraft:polished_diorite,minecraft:cyan_terracotta,71,71),(minecraft:polished_diorite,minecraft:cyan_terracotta,77,78),(minecraft:polished_diorite,minecraft:cyan_terracotta,85,85),(minecraft:polished_diorite,minecraft:cyan_terracotta,87,87),(minecraft:polished_diorite,minecraft:cyan_terracotta,93,94),(minecraft:polished_diorite,minecraft:cyan_terracotta,98,98),(minecraft:polished_diorite,minecraft:cyan_terracotta,102,103),(minecraft:polished_diorite,minecraft:cyan_terracotta,110,110),(minecraft:andesite,minecraft:cyan_terracotta,61,62),(minecraft:andesite,minecraft:cyan_terracotta,65,65),(minecraft:andesite,minecraft:cyan_terracotta,69,69),(minecraft:andesite,minecraft:cyan_terracotta,71,71),(minecraft:andesite,minecraft:cyan_terracotta,77,78),(minecraft:andesite,minecraft:cyan_terracotta,85,85),(minecraft:andesite,minecraft:cyan_terracotta,87,87),(minecraft:andesite,minecraft:cyan_terracotta,93,94),(minecraft:andesite,minecraft:cyan_terracotta,98,98),(minecraft:andesite,minecraft:cyan_terracotta,102,103),(minecraft:andesite,minecraft:cyan_terracotta,110,110),(minecraft:polished_andesite,minecraft:cyan_terracotta,61,62),(minecraft:polished_andesite,minecraft:cyan_terracotta,65,65),(minecraft:polished_andesite,minecraft:cyan_terracotta,69,69),(minecraft:polished_andesite,minecraft:cyan_terracotta,71,71),(minecraft:polished_andesite,minecraft:cyan_terracotta,77,78),(minecraft:polished_andesite,minecraft:cyan_terracotta,85,85),(minecraft:polished_andesite,minecraft:cyan_terracotta,87,87),(minecraft:polished_andesite,minecraft:cyan_terracotta,93,94),(minecraft:polished_andesite,minecraft:cyan_terracotta,98,98),(minecraft:polished_andesite,minecraft:cyan_terracotta,102,103),(minecraft:polished_andesite,minecraft:cyan_terracotta,110,110)
+UseWorldWaterLevel: true
+WaterBlock: minecraft:water
+IceBlock: minecraft:ice
+CooledLavaBlock: minecraft:lava
+BiomeTemperature: 2.0
+BiomeWetness: 0.3
+SkyColor: 0x7BA5FF
+WaterColor: 0x2B5972
+GrassColor: 0x8F824A
+FoliageColor: 0xB36E32
+GrassColorModifier: None
+StrongholdsEnabled: false
+OceanMonumentsEnabled: false
+NetherFortressesEnabled: false
+VillageType: disabled
+MineshaftType: disabled
+RareBuildingType: disabled
+WoodlandMansionsEnabled: false
+SpawnMonsters: [{"mob": "minecraft:spider", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:zombie", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:skeleton", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:creeper", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:slime", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 10, "min": 1, "max": 4}, {"mob": "minecraft:witch", "weight": 5, "min": 1, "max": 1}]
+SpawnCreatures: [{"mob": "minecraft:sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "minecraft:pig", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:cow", "weight": 8, "min": 4, "max": 4}, {"mob": "minecraft:wolf", "weight": 8, "min": 4, "max": 4}]
+SpawnWaterCreatures: [{"mob": "minecraft:squid", "weight": 10, "min": 4, "max": 4}]
+SpawnAmbientCreatures: [{"mob": "minecraft:bat", "weight": 10, "min": 8, "max": 8}]
+SpawnMiscCreatures: []
+SpawnAxolotls: []
+SpawnUndergroundWaterCreatures: []
+SpawnWaterAmbientCreatures: []
+InheritMobsBiomeName:
+BiomeTags:
+BiomeType: OVERWORLD
+CustomStructure(island_large,1.5,island_medium,1.0,island_small,0.75,island_tiny,4.0,fragment,40.0)
+Ore(minecraft:stone,64,4,90.47619,4,60,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,61,62,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,12.698413,63,64,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,65,65,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,19.047619,66,68,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,69,69,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,6.349206,70,70,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,71,71,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,31.746032,72,76,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,77,78,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,38.095238,79,84,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,85,85,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,6.349206,86,86,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,87,87,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,31.746032,88,92,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,93,94,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,19.047619,95,97,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,98,98,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,19.047619,99,101,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,102,103,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,1,38.095238,104,109,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,110,110,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,10,92.063492,111,255,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Ore(minecraft:stone,64,4,90.47619,4,60,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,61,62,minecraft:grass_block)
+Ore(minecraft:stone,64,1,12.698413,63,64,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,65,65,minecraft:grass_block)
+Ore(minecraft:stone,64,1,19.047619,66,68,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,69,69,minecraft:grass_block)
+Ore(minecraft:stone,64,1,6.349206,70,70,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,71,71,minecraft:grass_block)
+Ore(minecraft:stone,64,1,31.746032,72,76,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,77,78,minecraft:grass_block)
+Ore(minecraft:stone,64,1,38.095238,79,84,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,85,85,minecraft:grass_block)
+Ore(minecraft:stone,64,1,6.349206,86,86,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,87,87,minecraft:grass_block)
+Ore(minecraft:stone,64,1,31.746032,88,92,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,93,94,minecraft:grass_block)
+Ore(minecraft:stone,64,1,19.047619,95,97,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,98,98,minecraft:grass_block)
+Ore(minecraft:stone,64,1,19.047619,99,101,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,12.698413,102,103,minecraft:grass_block)
+Ore(minecraft:stone,64,1,38.095238,104,109,minecraft:grass_block)
+Ore(minecraft:cyan_terracotta,64,1,6.349206,110,110,minecraft:grass_block)
+Ore(minecraft:stone,64,10,92.063492,111,255,minecraft:grass_block)
+SurfacePatch(minecraft:stone,minecraft:air,4,255,minecraft:grass_block)
+Plant(minecraft:snow,80,50.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Plant(minecraft:snow,80,50.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Plant(minecraft:snow,80,50.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Plant(minecraft:snow,80,50.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Vein(minecraft:coal_ore,10,30,100.0,12,18,75,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:cyan_terracotta)
+Vein(minecraft:iron_ore,10,30,90.0,12,18,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:cyan_terracotta)
+Vein(minecraft:gold_ore,10,30,75.0,8,14,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Vein(minecraft:redstone_ore,10,30,75.0,8,18,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Vein(minecraft:lapis_ore,10,30,75.0,8,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Vein(minecraft:diamond_ore,10,20,50.0,4,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Vein(minecraft:emerald_ore,10,20,50.0,4,12,66,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:clay,8,10,50.0,0,52,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Ore(minecraft:coal_ore,12,15,100.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:cyan_terracotta)
+Ore(minecraft:iron_ore,8,15,90.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta,minecraft:cyan_terracotta)
+Ore(minecraft:gold_ore,8,6,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Ore(minecraft:redstone_ore,8,8,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Ore(minecraft:diamond_ore,8,4,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:lapis_ore,8,8,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:terracotta,minecraft:cyan_terracotta)
+Ore(minecraft:emerald_ore,8,4,75.0,0,250,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,5,95.3125,0,60,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,61,62,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,15.625,63,64,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,65,65,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,23.4375,66,68,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,69,69,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,7.8125,70,70,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,71,71,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,39.0625,72,76,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,77,78,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,46.875,79,84,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,85,85,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,7.8125,86,86,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,87,87,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,39.0625,88,92,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,93,94,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,23.4375,95,97,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,98,98,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,23.4375,99,101,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,102,103,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,1,46.875,104,109,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,110,110,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:andesite,32,12,94.401042,111,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:diorite,32,5,95.3125,0,60,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,61,62,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,15.625,63,64,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,65,65,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,23.4375,66,68,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,69,69,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,7.8125,70,70,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,71,71,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,39.0625,72,76,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,77,78,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,46.875,79,84,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,85,85,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,7.8125,86,86,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,87,87,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,39.0625,88,92,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,93,94,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,23.4375,95,97,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,98,98,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,23.4375,99,101,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,102,103,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,1,46.875,104,109,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,110,110,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:diorite,32,12,94.401042,111,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:granite,32,5,95.3125,0,60,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,61,62,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,15.625,63,64,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,65,65,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,23.4375,66,68,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,69,69,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,7.8125,70,70,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,71,71,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,39.0625,72,76,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,77,78,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,46.875,79,84,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,85,85,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,7.8125,86,86,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,87,87,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,39.0625,88,92,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,93,94,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,23.4375,95,97,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,98,98,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,23.4375,99,101,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,15.625,102,103,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,1,46.875,104,109,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:cyan_terracotta,32,1,7.8125,110,110,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:cyan_terracotta)
+Ore(minecraft:granite,32,12,94.401042,111,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)

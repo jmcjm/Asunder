@@ -1,0 +1,42 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 24
+MaxHeight: 27
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+Block(-1,-1,0,minecraft:terracotta)
+Block(-1,0,0,minecraft:terracotta)
+Block(-1,1,0,minecraft:terracotta)
+Block(0,-2,0,minecraft:terracotta)
+Block(0,-2,1,minecraft:terracotta)
+Block(0,-1,-1,minecraft:terracotta)
+Block(0,-1,0,minecraft:terracotta)
+Block(0,-1,1,minecraft:terracotta)
+Block(0,0,-1,minecraft:terracotta)
+Block(0,0,0,minecraft:terracotta)
+Block(0,0,1,minecraft:terracotta)
+Block(0,1,0,minecraft:terracotta)
+Block(0,1,1,minecraft:terracotta)
+Block(0,2,0,minecraft:terracotta)
+Block(0,2,1,minecraft:terracotta)
+Block(0,3,0,minecraft:terracotta)
+Block(1,-2,0,minecraft:terracotta)
+Block(1,-1,0,minecraft:terracotta)
+Block(1,-1,1,minecraft:terracotta)
+Block(1,0,0,minecraft:terracotta)
+Block(1,0,1,minecraft:terracotta)
+Block(1,1,0,minecraft:terracotta)
+Block(1,2,0,minecraft:terracotta)
+BlockCheck(0,-1,0,minecraft:terracotta,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+BlockCheck(0,0,0,minecraft:air)
+BlockCheck(0,1,0,minecraft:air)

@@ -1,0 +1,17 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,RuinedPathCENTRE,NORTH,1,PathCENTRE,NORTH,2,GravelOreT1,NORTH,1,StandingStones2,NORTH,1,TotemBase,NORTH,1,RuinsBasement1,NORTH,1,RuinsBasement2,NORTH,1,RuinsBasement3,NORTH,1,RuinsBasement4,NORTH,1,11)

@@ -1,0 +1,76 @@
+ConfigVersion: 3
+BiomeSize: 4
+BiomeRarity: 100
+BiomeMapColor: 0xB6D0FF
+IsleInBiomes:
+BiomeSizeWhenIsle: 4
+BiomeRarityWhenIsle: 100
+BorderInBiomes:
+NotBorderNear:
+BiomeSizeWhenBorder: 4
+RiverBiome:
+BiomeHeight: 0.1
+BiomeVolatility: 0.2
+SmoothRadius: 2
+CustomHeightControlSmoothRadius: 0
+PeakFactor: 1.0
+ValleyFactor: 1.0
+Volatility1: 1.0
+Volatility2: 1.0
+VolatilityWeight1: 0.0
+VolatilityWeight2: 1.2
+DisableBiomeHeight: true
+CustomHeightControl: -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0
+StoneBlock: minecraft:air
+SurfaceBlock: minecraft:air
+GroundBlock: minecraft:air
+SurfaceAndGroundControl:
+ReplacedBlocks: None
+UseWorldWaterLevel: true
+WaterBlock: minecraft:water
+IceBlock: minecraft:ice
+CooledLavaBlock: minecraft:lava
+BiomeTemperature: 0.5
+BiomeWetness: 0.0
+SkyColor: 0x7BA4FF
+WaterColor: 0x3F76E4
+GrassColor: 0x8EB971
+FoliageColor: 0x71A74D
+GrassColorModifier: None
+StrongholdsEnabled: false
+OceanMonumentsEnabled: true
+NetherFortressesEnabled: false
+VillageType: disabled
+MineshaftType: disabled
+RareBuildingType: disabled
+WoodlandMansionsEnabled: false
+SpawnMonsters: []
+SpawnCreatures: []
+SpawnWaterCreatures: []
+SpawnAmbientCreatures: []
+SpawnMiscCreatures: []
+SpawnAxolotls: []
+SpawnUndergroundWaterCreatures: []
+SpawnWaterAmbientCreatures: []
+InheritMobsBiomeName:
+BiomeTags:
+BiomeType: OVERWORLD
+Liquid(minecraft:water,85,100.0,32,224,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Liquid(minecraft:lava,85,100.0,32,224,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+SmallLake(minecraft:water,4,7.0,8,119)
+SmallLake(minecraft:lava,5,7.5,8,119)
+UnderWaterOre(minecraft:sand,5,3,72.932331,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
+UnderWaterOre(minecraft:clay,5,3,72.932331,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:gravel)
+UnderWaterOre(minecraft:gravel,4,1,68.992248,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:grass_block)
+Plant(Tallgrass,10,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Plant(Dandelion,2,100.0,12,250,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Plant(minecraft:carved_pumpkin[facing=south],1,3.0,12,250,minecraft:grass_block)
+Ore(minecraft:granite,33,10,100.0,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:diorite,33,10,100.0,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:andesite,33,10,100.0,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:coal_ore,17,20,100.0,0,127,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:iron_ore,9,20,90.0,0,63,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:gold_ore,9,2,75.0,0,31,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:redstone_ore,8,8,75.0,0,15,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:diamond_ore,8,1,75.0,0,15,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Ore(minecraft:lapis_ore,7,1,75.0,0,15,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)

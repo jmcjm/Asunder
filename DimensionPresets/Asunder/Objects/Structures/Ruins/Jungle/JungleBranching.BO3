@@ -1,0 +1,16 @@
+Author: LordSmellyPants
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 110
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 90
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,RuinsBasement1,NORTH,1,RuinsBasement2,NORTH,1,RuinsBasement3,NORTH,1,RuinsBasement4,NORTH,1,cavespiderden1,NORTH,1,MossDungeon1,NORTH,0.5,MossDungeon2,NORTH,0.5,MossDungeon3,NORTH,0.5,MossDungeon4,NORTH,0.5,MossDungeon5,NORTH,0.5,HeadBranching,NORTH,1.5,9)

@@ -1,0 +1,77 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 30
+MaxHeight: 42
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air,minecraft:water
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+Block(-8,11,-7,minecraft:stone)
+Block(-8,12,-7,minecraft:stone)
+Block(-8,13,-7,minecraft:stone)
+Block(-8,13,-6,minecraft:stone)
+Block(-8,14,-7,minecraft:stone)
+Block(-8,14,-6,minecraft:stone)
+Block(-8,15,-7,minecraft:stone)
+Block(-8,15,-6,minecraft:stone)
+Block(-8,15,-5,minecraft:stone)
+Block(-8,16,-7,minecraft:stone)
+Block(-8,16,-6,minecraft:stone)
+Block(-8,16,-5,minecraft:stone)
+Block(-8,17,-7,minecraft:stone)
+Block(-8,17,-6,minecraft:stone)
+Block(-8,18,-7,minecraft:stone)
+Block(-7,10,-7,minecraft:stone)
+Block(-7,11,-7,minecraft:stone)
+Block(-7,12,-7,minecraft:stone)
+Block(-7,13,-7,minecraft:stone)
+Block(-7,13,-6,minecraft:stone)
+Block(-7,14,-7,minecraft:stone)
+Block(-7,14,-6,minecraft:stone)
+Block(-7,15,-7,minecraft:stone)
+Block(-7,15,-6,minecraft:stone)
+Block(-7,15,-5,minecraft:stone)
+Block(-7,16,-7,minecraft:stone)
+Block(-7,16,-6,minecraft:stone)
+Block(-7,16,-5,minecraft:stone)
+Block(-7,17,-7,minecraft:stone)
+Block(-7,17,-6,minecraft:stone)
+Block(-7,18,-7,minecraft:stone)
+Block(-6,11,-7,minecraft:stone)
+Block(-6,12,-7,minecraft:stone)
+Block(-6,13,-7,minecraft:stone)
+Block(-6,13,-6,minecraft:stone)
+Block(-6,14,-7,minecraft:stone)
+Block(-6,14,-6,minecraft:stone)
+Block(-6,15,-7,minecraft:stone)
+Block(-6,15,-6,minecraft:stone)
+Block(-6,15,-5,minecraft:stone)
+Block(-6,16,-7,minecraft:stone)
+Block(-6,16,-6,minecraft:stone)
+Block(-6,16,-5,minecraft:stone)
+Block(-6,17,-7,minecraft:stone)
+Block(-6,17,-6,minecraft:stone)
+Block(-6,18,-7,minecraft:stone)
+Block(-5,11,-7,minecraft:stone)
+Block(-5,12,-7,minecraft:stone)
+Block(-5,13,-7,minecraft:stone)
+Block(-5,14,-7,minecraft:stone)
+Block(-5,14,-6,minecraft:stone)
+Block(-5,15,-7,minecraft:stone)
+Block(-5,15,-6,minecraft:stone)
+Block(-5,16,-7,minecraft:stone)
+Block(-5,16,-6,minecraft:stone)
+Block(-5,16,-5,minecraft:stone)
+Block(-5,17,-7,minecraft:stone)
+Block(-4,13,-7,minecraft:stone)
+Block(-4,14,-7,minecraft:stone)
+Block(-4,15,-7,minecraft:stone)
+Branch(16,0,0,patchyrockC2R2,NORTH,100)

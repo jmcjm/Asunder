@@ -1,0 +1,18 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 25.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 80
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(0,0,0,minecraft:air)
+WeightedBranch(0,0,0,CreeperHead1,SOUTH,20,CreeperHead1,EAST,20,CreeperHead1,WEST,20,CreeperHead1,NORTH,20,80)

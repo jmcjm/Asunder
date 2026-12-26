@@ -1,0 +1,21 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 230
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: All
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: dontPlace
+Branch(0,0,0,island_1x1,NORTH,100)

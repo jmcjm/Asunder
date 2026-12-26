@@ -1,0 +1,53 @@
+Author: LordSmellyPants
+Description: Converted version of the BO2 spores6
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 15
+MaxHeight: 26
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 5
+OutsideSourceBlock: placeAnyway
+Block(-2,10,3,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=true,up=true,west=true])
+Block(-3,9,2,minecraft:brown_mushroom_block[down=false,east=false,north=true,south=false,up=true,west=true])
+Block(-2,4,-1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-1,10,1,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=true,up=true,west=true])
+Block(0,10,1,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(-2,5,-1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-1,9,0,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=false,up=false,west=false])
+Block(-2,9,0,minecraft:brown_mushroom_block[down=false,east=false,north=true,south=false,up=true,west=true])
+Block(-2,6,0,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-1,9,-1,minecraft:brown_mushroom_block[down=false,east=true,north=true,south=false,up=true,west=false])
+Block(-2,11,3,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(-3,3,-2,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-3,4,-2,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(0,10,2,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=false,up=false,west=false])
+Block(-1,11,4,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(-1,10,0,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=false,up=true,west=true])
+Block(0,9,3,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(1,9,1,minecraft:brown_mushroom_block[down=false,east=true,north=true,south=false,up=true,west=false])
+Block(-2,10,2,minecraft:brown_mushroom_block[down=false,east=false,north=true,south=false,up=true,west=true])
+Block(1,10,2,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(0,10,3,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(-1,11,3,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=false,up=false,west=false])
+Block(0,11,3,minecraft:brown_mushroom_block[down=false,east=true,north=false,south=true,up=true,west=false])
+Block(-1,8,1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-1,7,1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-2,9,3,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=true,up=true,west=true])
+Block(-1,9,1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-2,9,1,minecraft:brown_mushroom_block[down=false,east=false,north=false,south=true,up=true,west=true])
+Block(-3,0,-1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-3,1,-1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(-3,2,-1,minecraft:mushroom_stem[down=false,east=true,north=true,south=true,up=false,west=true])
+Block(0,9,0,minecraft:brown_mushroom_block[down=false,east=true,north=true,south=false,up=true,west=false])
+Block(-1,11,2,minecraft:brown_mushroom_block[down=false,east=true,north=true,south=false,up=true,west=false])
+BlockCheck(0,1,0,minecraft:air)
+BlockCheck(0,0,0,minecraft:air)
+BlockCheck(0,-1,0,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+LightCheck(0,0,0,0,2)

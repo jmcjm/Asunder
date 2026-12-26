@@ -1,0 +1,46 @@
+Author: Unknown
+Description: Converted version of the BO2 ShrubSpruce7
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 1
+Rarity: 5.0
+RotateRandomly: true
+SpawnHeight: highestSolidBlock
+MinHeight: 51
+MaxHeight: 239
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:sand,minecraft:red_sand,minecraft:grass_block,minecraft:water,minecraft:terracotta,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta,minecraft:clay,minecraft:sandstone,minecraft:chiseled_sandstone,minecraft:cut_sandstone,minecraft:air,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:gravel,minecraft:dead_bush,minecraft:short_grass,minecraft:fern,minecraft:dandelion,minecraft:poppy,minecraft:blue_orchid,minecraft:allium,minecraft:azure_bluet,minecraft:red_tulip,minecraft:orange_tulip,minecraft:white_tulip,minecraft:pink_tulip,minecraft:oxeye_daisy,minecraft:brown_mushroom,minecraft:red_mushroom
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: placeAnyway
+Block(0,0,1,minecraft:spruce_leaves)
+Block(0,1,0,minecraft:spruce_leaves)
+Block(0,0,0,minecraft:spruce_log)
+Block(0,0,2,minecraft:spruce_leaves)
+Block(0,1,1,minecraft:spruce_leaves)
+Block(-2,0,-1,minecraft:spruce_leaves)
+Block(0,0,-2,minecraft:spruce_leaves)
+Block(0,1,-1,minecraft:spruce_leaves)
+Block(0,0,-1,minecraft:spruce_leaves)
+Block(1,0,-2,minecraft:spruce_leaves)
+Block(-2,0,-2,minecraft:spruce_leaves)
+Block(1,0,-1,minecraft:spruce_leaves)
+Block(-1,0,-2,minecraft:spruce_leaves)
+Block(-1,0,-1,minecraft:spruce_leaves)
+Block(2,0,2,minecraft:spruce_leaves)
+Block(2,0,1,minecraft:spruce_leaves)
+Block(2,0,0,minecraft:spruce_leaves)
+Block(2,0,-1,minecraft:spruce_leaves)
+Block(-2,0,1,minecraft:spruce_leaves)
+Block(-2,0,0,minecraft:spruce_leaves)
+Block(-1,0,1,minecraft:spruce_leaves)
+Block(1,0,2,minecraft:spruce_leaves)
+Block(-1,1,0,minecraft:spruce_leaves)
+Block(1,1,1,minecraft:spruce_leaves)
+Block(-1,0,0,minecraft:spruce_leaves)
+Block(1,0,1,minecraft:spruce_leaves)
+Block(1,1,0,minecraft:spruce_leaves)
+Block(1,0,0,minecraft:spruce_leaves)
+Block(-1,0,2,minecraft:spruce_leaves)
+BlockCheck(0,-1,0,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:terracotta)

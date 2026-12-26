@@ -1,0 +1,21 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 1
+Rarity: 25.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 70
+MaxHeight: 70
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,CastleBase-1,NORTH,1,CastleBaseRuined-1,NORTH,1,CastleBaseRuined-2,NORTH,1,Castle1,NORTH,1,Castle2,NORTH,1,Castle3,NORTH,1,6)

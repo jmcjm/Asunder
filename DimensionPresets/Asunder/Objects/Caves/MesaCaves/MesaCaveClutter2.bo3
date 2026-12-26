@@ -1,0 +1,34 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 10.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 19
+MaxHeight: 22
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-3,-1,-1,minecraft:sandstone)
+Block(-3,0,-1,minecraft:sandstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false])
+Block(-1,-1,-1,minecraft:sandstone)
+Block(-1,-1,2,minecraft:sandstone)
+Block(-1,0,-1,minecraft:sandstone_slab)
+Block(-1,0,2,minecraft:sandstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false])
+Block(0,-1,-2,minecraft:sandstone)
+Block(0,-1,-1,minecraft:netherrack)
+Block(0,-1,0,minecraft:sandstone)
+Block(0,-1,2,minecraft:sandstone)
+Block(0,0,-2,minecraft:sandstone_slab)
+Block(0,0,-1,minecraft:fire[age=15,east=false,north=false,south=false,up=false,west=false])
+Block(0,0,0,minecraft:sandstone_slab)
+Block(0,0,2,minecraft:sandstone_stairs[facing=south,half=bottom,shape=straight,waterlogged=false])
+Block(1,-1,-1,minecraft:sandstone)
+Block(1,0,-1,minecraft:sandstone_slab)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand)
+BlockCheck(0,1,0,minecraft:air)

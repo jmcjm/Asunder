@@ -1,0 +1,25 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 0
+MaxHeight: 256
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 15
+ExcludedBiomes: All
+SourceBlocks: minecraft:grass_block
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: dontPlace
+Block(0,0,0,minecraft:white_wool)
+Branch(0,1,0,StoneSpikes1,NORTH,50.0)
+Branch(1,0,0,StoneSpikes2,NORTH,75.0)
+Branch(0,0,1,StoneSpikes2,NORTH,75.0)
+Branch(1,0,1,StoneSpikes2,NORTH,75.0)

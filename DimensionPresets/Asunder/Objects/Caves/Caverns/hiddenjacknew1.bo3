@@ -1,0 +1,34 @@
+Author: MC_Pitman
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 50
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 75
+MaxHeight: 90
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-1,0,-1,minecraft:oak_leaves)
+Block(-1,0,0,minecraft:oak_leaves)
+Block(-1,1,0,minecraft:oak_leaves)
+Block(0,0,-1,minecraft:oak_leaves)
+Block(0,0,0,minecraft:oak_log)
+Block(0,0,1,minecraft:oak_leaves)
+Block(0,1,-1,minecraft:oak_leaves)
+Block(0,1,0,minecraft:jack_o_lantern)
+Block(0,1,1,minecraft:oak_leaves)
+Block(0,2,0,minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false])
+Block(1,0,-1,minecraft:oak_leaves)
+Block(1,0,0,minecraft:oak_leaves)
+Block(1,0,1,minecraft:oak_leaves)
+Block(1,1,0,minecraft:oak_leaves)
+Block(2,0,0,minecraft:oak_leaves)
+BlockCheck(0,1,0,minecraft:air)
+BlockCheck(0,0,0,minecraft:air)
+BlockCheck(0,-1,0,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)

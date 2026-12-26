@@ -1,0 +1,22 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 52
+MaxHeight: 56
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:grass_block
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: placeAnyway
+Block(0,-1,0,minecraft:water)
+BlockCheck(-1,-1,0,Solid)
+BlockCheck(0,-1,-1,Solid)
+BlockCheck(1,-1,0,Solid)
+BlockCheck(0,-1,1,Solid)
+WeightedBranch(0,0,0,BushCave1,NORTH,20,BushCave2,NORTH,20,BushCave3,NORTH,20,60)

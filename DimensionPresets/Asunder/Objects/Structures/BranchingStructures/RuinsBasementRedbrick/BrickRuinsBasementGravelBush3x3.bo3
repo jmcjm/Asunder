@@ -1,0 +1,42 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 52
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-1,-2,0,minecraft:stone)
+Block(-1,-1,0,minecraft:stone)
+Block(-1,0,0,minecraft:stone)
+Block(-1,1,0,minecraft:brick_slab)
+Block(0,-2,-1,minecraft:stone)
+Block(0,-2,0,minecraft:stone)
+Block(0,-2,1,minecraft:stone)
+Block(0,-1,-1,minecraft:stone)
+Block(0,-1,0,minecraft:stone)
+Block(0,-1,1,minecraft:stone)
+Block(0,0,-1,minecraft:stone)
+Block(0,0,0,minecraft:dirt)
+Block(0,0,1,minecraft:gravel)
+Block(0,1,0,minecraft:short_grass)
+Block(1,-2,0,minecraft:stone)
+Block(1,-2,1,minecraft:stone)
+Block(1,-1,0,minecraft:stone)
+Block(1,-1,1,minecraft:stone)
+Block(1,0,0,minecraft:stone)
+Block(1,0,1,minecraft:stone)
+Block(1,1,0,minecraft:oak_log)
+Block(1,1,1,minecraft:gravel)
+Block(1,2,0,minecraft:oak_leaves)
+BlockCheckNot(0,0,0,minecraft:water)
+BlockCheckNot(0,0,0,minecraft:oak_log,minecraft:spruce_log,minecraft:birch_log,minecraft:jungle_log,minecraft:oak_wood,minecraft:spruce_wood,minecraft:birch_wood,minecraft:jungle_wood)
+BlockCheck(0,-1,0,minecraft:grass_block,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:gravel)

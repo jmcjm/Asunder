@@ -1,0 +1,17 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 60
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+WeightedBranch(0,0,0,ArchStone1,NORTH,10,ArchStone2,NORTH,10,ArchStone3,NORTH,10,ArchStone4,NORTH,10,ArchStone5,NORTH,10,ArchStone6,NORTH,10,ArchStone7,NORTH,10,70)

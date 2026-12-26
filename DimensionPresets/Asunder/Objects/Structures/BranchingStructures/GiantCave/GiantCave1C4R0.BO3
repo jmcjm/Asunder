@@ -1,0 +1,81 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestBlock
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-8,0,8,minecraft:stone)
+Block(-8,1,8,minecraft:stone)
+Block(-8,2,8,minecraft:stone)
+Block(-8,3,8,minecraft:stone)
+Block(-8,4,8,minecraft:stone)
+Block(-8,5,8,minecraft:stone)
+Block(-8,6,8,minecraft:stone)
+Block(-8,7,8,minecraft:stone)
+Block(-8,8,8,minecraft:stone)
+Block(-8,9,8,minecraft:stone)
+Block(-8,10,8,minecraft:stone)
+Block(-8,11,8,minecraft:stone)
+Block(-8,13,8,minecraft:stone)
+Block(-8,14,8,minecraft:stone)
+Block(-8,15,7,minecraft:stone)
+Block(-8,15,8,minecraft:stone)
+Block(-8,16,7,minecraft:stone)
+Block(-8,16,8,minecraft:stone)
+Block(-8,17,7,minecraft:stone)
+Block(-8,17,8,minecraft:stone)
+Block(-8,18,7,minecraft:stone)
+Block(-8,18,8,minecraft:stone)
+Block(-8,19,7,minecraft:dirt)
+Block(-8,19,8,minecraft:stone)
+Block(-8,20,7,minecraft:dirt)
+Block(-8,20,8,minecraft:stone)
+Block(-8,21,7,minecraft:dirt)
+Block(-8,21,8,minecraft:stone)
+Block(-8,22,7,minecraft:grass_block)
+Block(-8,22,8,minecraft:dirt)
+Block(-8,23,8,minecraft:dirt)
+Block(-8,24,8,minecraft:dirt)
+Block(-8,25,8,minecraft:grass_block)
+Block(-7,0,8,minecraft:stone)
+Block(-7,1,8,minecraft:stone)
+Block(-7,2,8,minecraft:stone)
+Block(-7,3,8,minecraft:stone)
+Block(-7,4,8,minecraft:stone)
+Block(-7,5,8,minecraft:stone)
+Block(-7,6,8,minecraft:stone)
+Block(-7,7,8,minecraft:stone)
+Block(-7,8,8,minecraft:stone)
+Block(-7,9,8,minecraft:stone)
+Block(-7,10,8,minecraft:stone)
+Block(-7,14,8,minecraft:stone)
+Block(-7,15,7,minecraft:stone)
+Block(-7,15,8,minecraft:stone)
+Block(-7,16,7,minecraft:dirt)
+Block(-7,16,8,minecraft:stone)
+Block(-7,17,7,minecraft:dirt)
+Block(-7,17,8,minecraft:stone)
+Block(-7,18,7,minecraft:dirt)
+Block(-7,18,8,minecraft:stone)
+Block(-7,19,7,minecraft:grass_block)
+Block(-7,19,8,minecraft:stone)
+Block(-7,20,8,minecraft:dirt)
+Block(-7,21,8,minecraft:dirt)
+Block(-7,22,8,minecraft:dirt)
+Block(-7,23,8,minecraft:grass_block)
+Block(-6,14,8,minecraft:stone)
+Block(-6,15,8,minecraft:stone)
+Block(-6,16,8,minecraft:dirt)
+Block(-6,17,8,minecraft:dirt)
+Block(-6,18,8,minecraft:dirt)
+Block(-6,19,8,minecraft:grass_block)

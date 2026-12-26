@@ -1,0 +1,32 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 50
+MaxHeight: 51
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-8,0,-1,minecraft:sandstone)
+Block(-8,0,0,minecraft:sandstone)
+Block(-8,0,1,minecraft:sandstone)
+Block(-8,0,2,minecraft:sandstone)
+Block(-8,1,-1,minecraft:sandstone)
+Block(-8,1,0,minecraft:sandstone)
+Block(-8,1,1,minecraft:sandstone)
+Block(-8,1,2,minecraft:sandstone)
+Block(-8,2,-1,minecraft:sandstone)
+Block(-8,2,0,minecraft:sandstone)
+Block(-8,2,1,minecraft:sandstone)
+Block(-8,2,2,minecraft:sandstone)
+Block(-8,3,-1,minecraft:sand)
+Block(-8,3,0,minecraft:sand)
+Block(-8,3,1,minecraft:sand)
+Block(-8,3,2,minecraft:sand)

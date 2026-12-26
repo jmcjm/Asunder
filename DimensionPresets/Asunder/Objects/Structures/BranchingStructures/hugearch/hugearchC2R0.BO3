@@ -1,0 +1,18 @@
+Author: LordSmellyPants
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 35
+MaxHeight: 45
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-8,7,5,minecraft:stone)
+Block(-8,7,6,minecraft:stone)
+Block(-8,7,8,minecraft:stone)

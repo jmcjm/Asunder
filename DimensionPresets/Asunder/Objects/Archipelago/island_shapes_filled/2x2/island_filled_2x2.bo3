@@ -1,0 +1,52 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 255
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: All
+MaxPercentageOutsideSourceBlock: 110
+OutsideSourceBlock: placeAnyway
+BlockCheck(-16,-12,-16,minecraft:air)
+BlockCheck(-16,-8,-16,minecraft:air)
+BlockCheck(-16,-4,-16,minecraft:air)
+BlockCheck(-16,0,-16,minecraft:air)
+BlockCheck(-16,4,-16,minecraft:air)
+BlockCheck(-16,8,-16,minecraft:air)
+BlockCheck(-16,12,-16,minecraft:air)
+BlockCheck(-16,-12,16,minecraft:air)
+BlockCheck(-16,-8,16,minecraft:air)
+BlockCheck(-16,-4,16,minecraft:air)
+BlockCheck(-16,0,16,minecraft:air)
+BlockCheck(-16,4,16,minecraft:air)
+BlockCheck(-16,8,16,minecraft:air)
+BlockCheck(-16,12,16,minecraft:air)
+BlockCheck(16,-12,-16,minecraft:air)
+BlockCheck(16,-8,-16,minecraft:air)
+BlockCheck(16,-4,-16,minecraft:air)
+BlockCheck(16,0,-16,minecraft:air)
+BlockCheck(16,4,-16,minecraft:air)
+BlockCheck(16,8,-16,minecraft:air)
+BlockCheck(16,12,-16,minecraft:air)
+BlockCheck(16,-12,16,minecraft:air)
+BlockCheck(16,-8,16,minecraft:air)
+BlockCheck(16,-4,16,minecraft:air)
+BlockCheck(16,0,16,minecraft:air)
+BlockCheck(16,4,16,minecraft:air)
+BlockCheck(16,8,16,minecraft:air)
+BlockCheck(16,12,16,minecraft:air)
+WeightedBranch(-7,0,-8,corner_filled_1,WEST,10,corner_filled_2,WEST,20,corner_filled_3,WEST,20,corner_filled_4,WEST,20,corner_filled_5,WEST,20,corner_filled_6,WEST,10)
+WeightedBranch(9,0,-7,corner_filled_1,NORTH,10,corner_filled_2,NORTH,20,corner_filled_3,NORTH,20,corner_filled_4,NORTH,20,corner_filled_5,NORTH,20,corner_filled_6,NORTH,10)
+WeightedBranch(8,0,9,corner_filled_1,EAST,10,corner_filled_2,EAST,20,corner_filled_3,EAST,20,corner_filled_4,EAST,20,corner_filled_5,EAST,20,corner_filled_6,EAST,10)
+WeightedBranch(-8,0,8,corner_filled_1,SOUTH,10,corner_filled_2,SOUTH,20,corner_filled_3,SOUTH,20,corner_filled_4,SOUTH,20,corner_filled_5,SOUTH,20,corner_filled_6,SOUTH,10)

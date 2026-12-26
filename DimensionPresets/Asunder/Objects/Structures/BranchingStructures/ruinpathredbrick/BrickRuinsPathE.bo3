@@ -1,0 +1,28 @@
+Author: MC_Pitman
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 100
+MaxBranchDepth: 6
+ExcludedBiomes: All
+SourceBlocks: minecraft:grass_block,minecraft:gravel
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+RandomBlock(-1,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+WeightedBranch(0,0,4,BrickRuinsBasementWall2x3,EAST,25,BrickRuinsBasementWall1x1,EAST,25,BrickRuinsBasementCobble1x1,EAST,25,BrickRuinsBasementCobblestone2x2,EAST,25,BrickRuinsPathEnd,NORTH,25,150)
+WeightedBranch(0,0,-4,BrickRuinsBasementWall2x3,EAST,25,BrickRuinsBasementWall1x1,EAST,25,BrickRuinsBasementCobble1x1,EAST,25,BrickRuinsBasementCobblestone2x2,EAST,25,BrickRuinsPathEnd,NORTH,25,150)
+WeightedBranch(3,-1,0,BrickRuinsPathE,NORTH,80,BrickRuinsBasement1,NORTH,5,BrickRuinsBasement2,NORTH,5,BrickRuinsBasement3,NORTH,5,BrickRuinsBasement4,NORTH,5,BrickRuinedVillageHouse1,NORTH,5,BrickRuinedVillageHouse2,NORTH,5,BrickRuinedVillageHouse3,NORTH,5,BrickRuinedVillageHouse4,NORTH,5,BrickRuinedVillageHouse5,NORTH,5,125)

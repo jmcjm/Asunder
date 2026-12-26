@@ -1,0 +1,36 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 8
+MaxHeight: 240
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 0
+OutsideSourceBlock: dontPlace
+BlockCheck(0,0,0,minecraft:air)
+BlockCheck(0,-1,0,minecraft:air)
+BlockCheck(0,-2,0,minecraft:air)
+BlockCheck(0,-3,0,minecraft:air)
+BlockCheck(0,-4,0,minecraft:air)
+BlockCheck(0,-5,0,minecraft:air)
+BlockCheck(0,-6,0,minecraft:air)
+BlockCheck(0,-7,0,minecraft:air)
+BlockCheck(4,0,4,minecraft:air)
+BlockCheck(-4,0,4,minecraft:air)
+BlockCheck(4,0,-4,minecraft:air)
+BlockCheck(-4,0,-4,minecraft:air)
+WeightedBranch(0,0,0,fragment_1,NORTH,5,fragment_2,NORTH,5,fragment_3,NORTH,5,fragment_4,NORTH,5,fragment_5,NORTH,5,fragment_6,NORTH,5,fragment_7,NORTH,5,fragment_8,NORTH,5,fragment_9,NORTH,5,fragment_10,NORTH,5,fragment_11,NORTH,5,fragment_12,NORTH,5,fragment_13,NORTH,5,fragment_14,NORTH,5,fragment_15,NORTH,5,fragment_16,NORTH,5,fragment_17,NORTH,5,fragment_18,NORTH,5,fragment_19,NORTH,5,fragment_20,NORTH,5,100)
+WeightedBranch(1,2,1,fragment_1,NORTH,5,fragment_2,NORTH,5,fragment_3,NORTH,5,fragment_4,NORTH,5,fragment_5,NORTH,5,fragment_6,NORTH,5,fragment_7,NORTH,5,fragment_8,NORTH,5,fragment_9,NORTH,5,fragment_10,NORTH,5,fragment_11,NORTH,5,fragment_12,NORTH,5,fragment_13,NORTH,5,fragment_14,NORTH,5,fragment_15,NORTH,5,fragment_16,NORTH,5,fragment_17,NORTH,5,fragment_18,NORTH,5,fragment_19,NORTH,5,fragment_20,NORTH,5,100)
+WeightedBranch(-1,2,-1,fragment_1,NORTH,5,fragment_2,NORTH,5,fragment_3,NORTH,5,fragment_4,NORTH,5,fragment_5,NORTH,5,fragment_6,NORTH,5,fragment_7,NORTH,5,fragment_8,NORTH,5,fragment_9,NORTH,5,fragment_10,NORTH,5,fragment_11,NORTH,5,fragment_12,NORTH,5,fragment_13,NORTH,5,fragment_14,NORTH,5,fragment_15,NORTH,5,fragment_16,NORTH,5,fragment_17,NORTH,5,fragment_18,NORTH,5,fragment_19,NORTH,5,fragment_20,NORTH,5,100)
+WeightedBranch(0,-1,0,fragment_1,EAST,5,fragment_2,EAST,5,fragment_3,EAST,5,fragment_4,EAST,5,fragment_5,EAST,5,fragment_6,EAST,5,fragment_7,EAST,5,fragment_8,EAST,5,fragment_9,EAST,5,fragment_10,EAST,5,fragment_11,EAST,5,fragment_12,EAST,5,fragment_13,EAST,5,fragment_14,EAST,5,fragment_15,EAST,5,fragment_16,EAST,5,fragment_17,EAST,5,fragment_18,EAST,5,fragment_19,EAST,5,fragment_20,EAST,5,100)

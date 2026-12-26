@@ -1,0 +1,25 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestSolidBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 50
+MaxHeight: 60
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+Block(0,0,0,minecraft:stone)
+Branch(0,1,0,JaggedCliffs1,NORTH,10.0)
+Branch(1,0,0,JaggedCliffs2,EAST,100.0)
+Branch(0,0,1,JaggedCliffs2,WEST,100.0)
+Branch(1,0,1,JaggedCliffs2,SOUTH,100.0)

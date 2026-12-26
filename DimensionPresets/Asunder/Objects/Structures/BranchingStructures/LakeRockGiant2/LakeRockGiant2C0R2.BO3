@@ -1,0 +1,44 @@
+Author: Unknown
+Description: This BO3 was converted from a schematic using the MineCraft Worlds Editor. Unfortunately the author and description information for the schematic could not be found. If you know who the author of the schematic is then please tell the author of this BO3!
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 40
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: randomY
+MinHeight: 20
+MaxHeight: 22
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-6,16,-7,minecraft:stone)
+Block(-6,17,-7,minecraft:stone)
+Block(-6,18,-7,minecraft:stone)
+Block(-5,15,-7,minecraft:stone)
+Block(-5,16,-7,minecraft:stone)
+Block(-5,17,-7,minecraft:stone)
+Block(-5,18,-7,minecraft:stone)
+Block(-5,19,-7,minecraft:stone)
+Block(-4,14,-7,minecraft:stone)
+Block(-4,15,-7,minecraft:stone)
+Block(-4,16,-7,minecraft:stone)
+Block(-4,17,-7,minecraft:stone)
+Block(-4,18,-7,minecraft:stone)
+Block(-4,19,-7,minecraft:stone)
+Block(-4,20,-7,minecraft:stone)
+Block(-3,14,-7,minecraft:stone)
+Block(-3,15,-7,minecraft:stone)
+Block(-3,16,-7,minecraft:stone)
+Block(-3,17,-7,minecraft:stone)
+Block(-3,18,-7,minecraft:stone)
+Block(-3,19,-7,minecraft:stone)
+Block(-2,15,-7,minecraft:stone)
+Block(-2,16,-7,minecraft:stone)
+Block(-2,17,-7,minecraft:stone)
+Block(-2,18,-7,minecraft:stone)
+Block(-1,16,-7,minecraft:stone)
+Block(-1,17,-7,minecraft:stone)
+Branch(16,0,0,LakeRockGiant2C1R2,NORTH,100)

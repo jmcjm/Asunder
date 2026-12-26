@@ -1,0 +1,21 @@
+Author: EmptyStar
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 3.0
+RotateRandomly: true
+SpawnHeight: randomY
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MinHeight: 0
+MaxHeight: 255
+MaxBranchDepth: 1024
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 110
+OutsideSourceBlock: dontPlace
+WeightedBranch(0,0,0,floating_boulder_1,NORTH,9,floating_boulder_2,NORTH,7,floating_boulder_3,NORTH,7,floating_boulder_4,NORTH,7,floating_boulder_5,NORTH,7,floating_boulder_6,NORTH,7,floating_boulder_7,NORTH,7,floating_boulder_8,NORTH,7,floating_boulder_9,NORTH,7,floating_boulder_10,NORTH,7,floating_boulder_11,NORTH,7,floating_boulder_12,NORTH,7,floating_boulder_13,NORTH,7,floating_boulder_14,NORTH,7)

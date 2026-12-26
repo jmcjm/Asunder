@@ -1,0 +1,41 @@
+Author: MC_Pitman
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 100
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:grass_block,minecraft:gravel
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: dontPlace
+RandomBlock(-2,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-2,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-2,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,-2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(-1,-1,2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,-2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(0,-1,2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,-2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(1,-1,2,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(2,-1,-1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(2,-1,0,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+RandomBlock(2,-1,1,minecraft:cobblestone,33,minecraft:mossy_cobblestone,33,minecraft:gravel,33,minecraft:grass_block,100)
+Branch(4,-1,0,BrickRuinsPathE,NORTH,100)
+Branch(-4,-1,0,BrickRuinsPathW,NORTH,100)
+Branch(0,-1,4,BrickRuinsPathS,NORTH,100)
+Branch(0,-1,-4,BrickRuinsPathN,NORTH,100)

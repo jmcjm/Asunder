@@ -1,0 +1,21 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 2
+ExcludedBiomes: All
+SourceBlocks: minecraft:water
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+RandomBlock(0,0,0,minecraft:gold_ore,70,minecraft:gravel,70)
+WeightedBranch(3,0,0,GravelOreRiverT3,NORTH,20,GravelOreRiverGoldT2,NORTH,50,100)
+WeightedBranch(-1,0,2,GravelOreRiverT3,NORTH,50,GravelOreRiverGoldT2,NORTH,30,100)
+WeightedBranch(0,1,0,GravelOreRiverT3,NORTH,20,GravelOreRiverGoldT2,NORTH,50,100)
+WeightedBranch(-3,0,4,GravelOreRiverT3,NORTH,50,GravelOreRiverGoldT2,NORTH,30,100)

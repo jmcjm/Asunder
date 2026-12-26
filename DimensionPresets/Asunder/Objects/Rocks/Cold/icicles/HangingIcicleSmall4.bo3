@@ -1,0 +1,52 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 15
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 52
+MaxHeight: 100
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-2,-6,0,minecraft:ice)
+Block(-2,-5,0,minecraft:ice)
+Block(-2,-4,0,minecraft:ice)
+Block(-2,-3,0,minecraft:ice)
+Block(-2,-2,0,minecraft:ice)
+Block(-2,-1,0,minecraft:ice)
+Block(-2,0,0,minecraft:ice)
+Block(-2,1,0,minecraft:ice)
+Block(-1,-1,1,minecraft:ice)
+Block(-1,0,1,minecraft:ice)
+Block(0,-4,0,minecraft:ice)
+Block(0,-3,0,minecraft:ice)
+Block(0,-2,0,minecraft:ice)
+Block(0,-2,1,minecraft:ice)
+Block(0,-1,0,minecraft:ice)
+Block(0,-1,1,minecraft:packed_ice)
+Block(0,-1,2,minecraft:ice)
+Block(0,0,0,minecraft:ice)
+Block(0,0,1,minecraft:ice)
+Block(0,1,0,minecraft:ice)
+Block(0,1,1,minecraft:ice)
+Block(1,-2,0,minecraft:ice)
+Block(1,-1,-1,minecraft:ice)
+Block(1,-1,0,minecraft:packed_ice)
+Block(1,-1,1,minecraft:ice)
+Block(1,0,-1,minecraft:ice)
+Block(1,0,0,minecraft:ice)
+Block(1,1,0,minecraft:ice)
+Block(2,-4,-1,minecraft:ice)
+Block(2,-3,-1,minecraft:ice)
+Block(2,-2,-1,minecraft:ice)
+Block(2,-1,-1,minecraft:ice)
+Block(2,-1,0,minecraft:ice)
+Block(2,0,0,minecraft:ice)
+BlockCheck(0,1,0,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:snow_block)
+BlockCheck(0,-1,0,minecraft:air)

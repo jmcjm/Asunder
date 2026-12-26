@@ -1,0 +1,26 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestBlock
+MinHeight: 0
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-1,-1,0,minecraft:snow_block)
+Block(-1,0,0,minecraft:snow[layers=4])
+Block(0,-1,-1,minecraft:snow_block)
+Block(0,-1,0,minecraft:snow_block)
+Block(0,-1,1,minecraft:snow_block)
+Block(0,0,-1,minecraft:snow[layers=2])
+Block(0,0,0,minecraft:snow_block)
+Block(0,0,1,minecraft:snow[layers=6])
+Block(1,-1,0,minecraft:snow_block)
+Block(1,0,0,minecraft:snow[layers=4])

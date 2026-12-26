@@ -1,0 +1,24 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 52
+MaxHeight: 256
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(0,-2,0,minecraft:sandstone)
+Block(0,-1,0,minecraft:sandstone)
+Block(0,0,0,minecraft:gravel)
+Block(0,1,0,minecraft:cobblestone_wall)
+BlockCheckNot(0,0,0,minecraft:water)
+BlockCheckNot(0,0,0,minecraft:oak_log,minecraft:spruce_log,minecraft:birch_log,minecraft:jungle_log,minecraft:oak_wood,minecraft:spruce_wood,minecraft:birch_wood,minecraft:jungle_wood)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:sandstone,minecraft:chiseled_sandstone,minecraft:cut_sandstone,minecraft:orange_terracotta)
+Branch(-1,0,-1,SandstoneRuinsBasementWall2x3,NORTH,20)

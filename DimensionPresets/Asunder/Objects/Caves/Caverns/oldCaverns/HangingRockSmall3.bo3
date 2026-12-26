@@ -1,0 +1,44 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 100
+MaxHeight: 106
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+Block(-1,-3,1,minecraft:stone)
+Block(-1,-2,1,minecraft:stone)
+Block(-1,-1,0,minecraft:stone)
+Block(-1,-1,1,minecraft:stone)
+Block(-1,0,0,minecraft:stone)
+Block(-1,0,1,minecraft:stone)
+Block(-1,1,0,minecraft:stone)
+Block(0,-5,1,minecraft:stone)
+Block(0,-4,1,minecraft:stone)
+Block(0,-3,1,minecraft:stone)
+Block(0,-2,0,minecraft:stone)
+Block(0,-2,1,minecraft:stone)
+Block(0,-2,2,minecraft:stone)
+Block(0,-1,-1,minecraft:stone)
+Block(0,-1,0,minecraft:water)
+Block(0,-1,1,minecraft:stone)
+Block(0,-1,2,minecraft:stone)
+Block(0,0,-1,minecraft:stone)
+Block(0,0,0,minecraft:stone)
+Block(0,0,1,minecraft:stone)
+Block(0,0,2,minecraft:stone)
+Block(0,1,0,minecraft:stone)
+Block(0,1,1,minecraft:stone)
+Block(0,2,0,minecraft:stone)
+Block(1,-1,0,minecraft:stone)
+Block(1,0,0,minecraft:stone)
+BlockCheck(0,1,0,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+LightCheck(0,0,0,0,14)

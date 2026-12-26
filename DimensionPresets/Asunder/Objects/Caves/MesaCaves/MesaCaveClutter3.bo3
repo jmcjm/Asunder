@@ -1,0 +1,48 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 10.0
+RotateRandomly: true
+SpawnHeight: randomY
+MinHeight: 19
+MaxHeight: 22
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 80
+OutsideSourceBlock: placeAnyway
+Block(-1,-1,-2,minecraft:sandstone)
+Block(-1,-1,-1,minecraft:sandstone)
+Block(-1,-1,0,minecraft:sandstone)
+Block(-1,-1,1,minecraft:sandstone)
+Block(-1,0,-2,minecraft:chiseled_sandstone)
+Block(-1,0,-1,minecraft:sandstone)
+Block(-1,0,0,minecraft:sandstone)
+Block(-1,0,1,minecraft:sandstone)
+Block(-1,1,0,minecraft:sandstone)
+Block(-1,1,1,minecraft:sandstone)
+Block(0,-1,-2,minecraft:sandstone)
+Block(0,-1,-1,minecraft:sandstone)
+Block(0,-1,0,minecraft:sandstone)
+Block(0,-1,1,minecraft:sandstone)
+RandomBlock(0,0,0,minecraft:chest,../../Structures/nbt/Chests/Rare1.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare2.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare3.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare4.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare5.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare6.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare7.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare8.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare9.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare10.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare11.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare12.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare13.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare14.nbt,15,minecraft:chest,../../Structures/nbt/Chests/Rare15.nbt,100)
+Block(0,0,1,minecraft:sandstone)
+Block(0,1,1,minecraft:chiseled_sandstone)
+Block(1,-1,-2,minecraft:sandstone)
+Block(1,-1,-1,minecraft:sandstone)
+Block(1,-1,0,minecraft:sandstone)
+Block(1,-1,1,minecraft:sandstone)
+Block(1,0,1,minecraft:sandstone)
+Block(1,1,1,minecraft:sandstone)
+Block(2,-1,-2,minecraft:sandstone)
+Block(2,-1,-1,minecraft:sandstone)
+Block(2,-1,0,minecraft:sandstone)
+Block(2,-1,1,minecraft:sandstone)
+RandomBlock(2,0,-1,minecraft:spawner,../../Structures/nbt/Spawner/Skeleton.nbt,50,minecraft:spawner,../../Structures/nbt/Spawner/Zombie.nbt,100)
+Block(2,0,0,minecraft:sandstone)
+Block(2,0,1,minecraft:sandstone)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:sandstone,minecraft:chiseled_sandstone,minecraft:cut_sandstone)
+BlockCheck(0,1,0,minecraft:air)

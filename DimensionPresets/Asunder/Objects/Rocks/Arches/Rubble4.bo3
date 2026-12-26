@@ -1,0 +1,50 @@
+Author: LordSmellyPants
+Description: No description given
+Version: 3
+SettingsMode: WriteDisable
+Tree: false
+Frequency: 1
+Rarity: 100.0
+RotateRandomly: false
+SpawnHeight: highestSolidBlock
+MinHeight: 0
+MaxHeight: 68
+MaxBranchDepth: 10
+ExcludedBiomes: All
+SourceBlocks: minecraft:water
+MaxPercentageOutsideSourceBlock: 99
+OutsideSourceBlock: placeAnyway
+Block(-1,-2,-1,minecraft:stone)
+Block(-1,-2,0,minecraft:stone)
+Block(-1,-1,-1,minecraft:stone)
+Block(-1,-1,0,minecraft:stone)
+Block(-1,-1,1,minecraft:stone)
+Block(-1,0,0,minecraft:stone)
+Block(-1,0,1,minecraft:stone)
+Block(0,-2,-1,minecraft:stone)
+Block(0,-2,0,minecraft:stone)
+Block(0,-2,1,minecraft:stone)
+Block(0,-1,-1,minecraft:stone)
+Block(0,-1,0,minecraft:stone)
+Block(0,-1,1,minecraft:stone)
+Block(0,-1,2,minecraft:stone)
+Block(0,0,-1,minecraft:stone)
+Block(0,0,0,minecraft:stone)
+Block(0,0,1,minecraft:stone)
+Block(0,0,2,minecraft:stone)
+Block(0,1,-1,minecraft:stone)
+Block(0,1,0,minecraft:stone)
+Block(0,1,1,minecraft:stone)
+Block(1,-2,0,minecraft:stone)
+Block(1,-2,1,minecraft:stone)
+Block(1,-2,2,minecraft:stone)
+Block(1,-1,0,minecraft:stone)
+Block(1,-1,1,minecraft:stone)
+Block(1,-1,2,minecraft:stone)
+Block(1,0,0,minecraft:stone)
+Block(1,0,1,minecraft:stone)
+Block(1,0,2,minecraft:stone)
+Block(1,1,1,minecraft:stone)
+Block(2,-2,1,minecraft:stone)
+Block(2,-1,1,minecraft:stone)
+Block(2,0,1,minecraft:stone)
