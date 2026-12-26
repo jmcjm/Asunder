@@ -27,10 +27,10 @@ GroundBlock: minecraft:air
 SurfaceAndGroundControl:
 ReplacedBlocks: (minecraft:stone,minecraft:sand,51,51),(minecraft:stone,minecraft:gravel,52,52),(minecraft:granite,minecraft:sand,51,51),(minecraft:granite,minecraft:gravel,52,52),(minecraft:polished_granite,minecraft:sand,51,51),(minecraft:polished_granite,minecraft:gravel,52,52),(minecraft:diorite,minecraft:sand,51,51),(minecraft:diorite,minecraft:gravel,52,52),(minecraft:polished_diorite,minecraft:sand,51,51),(minecraft:polished_diorite,minecraft:gravel,52,52),(minecraft:andesite,minecraft:sand,51,51),(minecraft:andesite,minecraft:gravel,52,52),(minecraft:polished_andesite,minecraft:sand,51,51),(minecraft:polished_andesite,minecraft:gravel,52,52)
 UseWorldWaterLevel: true
-WaterBlock: minecraft:ice
+WaterBlock: minecraft:water
 IceBlock: minecraft:ice
 CooledLavaBlock: minecraft:lava
-BiomeTemperature: 0.2
+BiomeTemperature: 0.1675
 BiomeWetness: 0.5
 SkyColor: 0x7DA2FF
 WaterColor: 0x3F76E4
@@ -103,3 +103,4 @@ Ore(minecraft:gravel,32,1,7.8125,52,52,minecraft:stone,minecraft:granite,minecra
 Ore(minecraft:granite,32,16,99.121094,53,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
 Ore(minecraft:grass_block,30,35,30.0,55,70,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol,minecraft:gravel)
 Ore(minecraft:stone,45,35,90.0,38,48,minecraft:dirt,minecraft:coarse_dirt,minecraft:podzol)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)

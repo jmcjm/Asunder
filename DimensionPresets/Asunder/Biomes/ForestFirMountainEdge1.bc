@@ -30,7 +30,7 @@ UseWorldWaterLevel: true
 WaterBlock: minecraft:water
 IceBlock: minecraft:ice
 CooledLavaBlock: minecraft:lava
-BiomeTemperature: 0.24
+BiomeTemperature: 0.1975
 BiomeWetness: 0.5
 SkyColor: 0x7DA2FF
 WaterColor: 0x3F76E4
@@ -91,3 +91,4 @@ Ore(minecraft:stone,25,100,66.0,90,150,minecraft:grass_block)
 Ore(minecraft:stone,15,80,100.0,100,200,minecraft:grass_block)
 Ore(minecraft:stone,15,80,100.0,150,200,minecraft:grass_block)
 Ore(minecraft:stone,15,60,80.0,52,255,minecraft:grass_block)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)

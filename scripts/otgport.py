@@ -77,6 +77,12 @@ def color(v):
     return '0x%06X' % client112.color(v)
 
 
+def snow_line_temperature(t):
+    """Keeps the 1.12 snow line. 1.12 lost 0.05 per 30 blocks above Y 64, 26.4 loses 0.05 per 40 above Y 80; snow is below 0.15."""
+    line = 64 + (t - 0.15) * 600
+    return t if t <= 0.15 or line > 255 else 0.15 + max(line - 80, 1) / 800
+
+
 def legacy_factor(v):
     """1.12 stored volatility and fracture as an offset from 1: v+1, or 1/(|v|+1) below zero."""
     v = float(v)
@@ -321,6 +327,10 @@ class Preset:
                 out += self.resource(name, fname, a, raw)
             except (M.MaterialError, ValueError, IndexError) as ex:
                 note('dropped-lines', f'{name}: {raw[:150]} -- {ex}')
+        # OTG 1.12 laid snow and ice itself, below 0.15 at the surface; it lost up to 0.32 on the way to Y 255.
+        # The pass of OTG 0.6 places nothing, so the vanilla feature does it.
+        if float(self.biomes[name][0]['BiomeTemperature']) < 0.47:
+            out.append('Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)')
         return out
 
     def plant(self, t):
@@ -452,7 +462,7 @@ class Preset:
         s = self.biomes[name][0]
         low = {k.lower(): v for k, v in s.items()}
         temp, wet = float(s['BiomeTemperature']), float(s['BiomeWetness'])
-        out = {'BiomeTemperature': fmt(temp), 'BiomeWetness': fmt(wet)}
+        out = {'BiomeTemperature': fmt(round(snow_line_temperature(temp), 5)), 'BiomeWetness': fmt(wet)}
         cols = {}
         for k in ('SkyColor', 'WaterColor', 'GrassColor', 'FoliageColor'):
             cols[k] = client112.color(s[k])
@@ -522,8 +532,10 @@ class Preset:
         w['SurfaceAndGroundControl'] = self.surface_control(s.get('SurfaceAndGroundControl', ''))
         w['ReplacedBlocks'] = self.replaced_text(name)
         w['UseWorldWaterLevel'] = 'true'
+        # With UseWorldWaterLevel 1.12 took the liquids from WorldConfig.ini as well; 0.6 takes them from the biome.
+        liquids = self.world if s.get('UseWorldWaterLevel', '').lower() == 'true' else s
         for k in ('WaterBlock', 'IceBlock', 'CooledLavaBlock'):
-            w[k] = M.block(s[k])
+            w[k] = M.block(liquids[k])
         w.update(self.visuals(name))
         for k in ('StrongholdsEnabled', 'OceanMonumentsEnabled', 'NetherFortressesEnabled', 'VillageType', 'MineshaftType',
                   'RareBuildingType'):

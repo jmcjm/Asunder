@@ -86,3 +86,4 @@ Ore(minecraft:diorite,32,9,91.145833,151,255,minecraft:stone,minecraft:granite,m
 Ore(minecraft:granite,32,5,81.25,0,51,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
 Ore(minecraft:packed_ice,32,8,96.679688,52,150,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:packed_ice)
 Ore(minecraft:granite,32,9,91.145833,151,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)

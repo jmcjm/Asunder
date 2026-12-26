@@ -10,6 +10,7 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 - **Height 0 to 255**, as in the original, and not -64 to 319. There is no ground below the islands, so a deeper world would only be a longer fall.
 - **Biome layout.** `BiomeMode: BeforeGroups` no longer exists. Three biome groups give the same shares: DioriteCliffs 1 %, ice biomes 1 in 16 of the rest. In that mode `BiomeSize` and `BiomeRarity` also applied to isles and borders, so they are copied to those settings.
 - JungleEdge M and TundraMountains no longer name a biome to be an isle in. 1.12 placed isles and borders only if `WorldConfig.ini` listed them, and these two were not listed. OTG 0.6 ignores that list.
+- Eight biomes name ice as their `WaterBlock`. 1.12 ignored that, because `UseWorldWaterLevel` took the liquids from `WorldConfig.ini`; they now say water.
 - Caves, rivers, structures and bedrock stay off, as in the original.
 
 ## Blocks
@@ -22,6 +23,7 @@ A port of Asunder v1.2 by EmptyStar, made from Biome Bundle by MC_Pitman, from O
 
 ## Look
 - Grass, leaves, water and sky have the colours the 1.12 client drew. It showed the biome named in `ReplaceToBiomeName`, and rain and mobs followed that biome too. Rain or dryness changed in 43 biomes for that reason.
+- **Snow and ice.** The mod's own snow pass places nothing in OTG 0.6. Biomes where 1.12 could show snow (116 of 428) have the line `Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)`, which lets Minecraft do it. `BiomeTemperature` between 0.15 and 0.47 is lowered a little (0.2 to 0.1675, for example), because Minecraft now counts the cold of height from Y 80 instead of 64 and more slowly. That keeps the snow line where 1.12 had it, Y 94 in this example.
 
 ## Left out
 - 28 objects whose name another object already had. 1.12 loaded only the first one.

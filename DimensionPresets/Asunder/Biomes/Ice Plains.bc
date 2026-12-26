@@ -90,3 +90,4 @@ Ore(minecraft:granite,32,20,100.0,0,255,minecraft:stone,minecraft:granite,minecr
 Ore(minecraft:snow_block,20,50,50.0,52,128,minecraft:grass_block)
 Ore(minecraft:packed_ice,20,60,50.0,52,128,minecraft:grass_block)
 Ore(minecraft:ice,20,100,50.0,52,128,minecraft:grass_block)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)

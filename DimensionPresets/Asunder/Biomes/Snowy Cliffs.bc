@@ -93,3 +93,4 @@ Ore(minecraft:diorite,32,20,100.0,0,255,minecraft:stone,minecraft:granite,minecr
 Ore(minecraft:granite,32,20,100.0,0,255,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite)
 Ore(minecraft:grass_block,10,100,100.0,60,250,minecraft:gravel)
 Ore(minecraft:stone,10,100,100.0,60,250,minecraft:gravel)
+Registry(minecraft:freeze_top_layer,TOP_LAYER_MODIFICATION)
